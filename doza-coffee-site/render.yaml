@@ -7,7 +7,7 @@ services:
     staticPublishPath: ./dist
     envVars:
       - key: SITE_URL
-        value: https://doza-cofee-plus.onrender.com
+        value: https://doza-coffee.onrender.com
     headers:
       - path: /_app/*
         name: Cache-Control

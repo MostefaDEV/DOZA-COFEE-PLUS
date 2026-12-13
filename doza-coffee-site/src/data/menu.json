@@ -1,1247 +1,337 @@
 {
-  "_note": "Prices and items copied from Doza's Yassir listing on 13 Dec 2026 (in-shop prices may differ: check them). Items marked 'Épuisé' on Yassir have no price there and are left out. 'groups' are the tabs; each lists the categories it shows. 'desc' is optional. options.extras = the add-ons in optionSets.extras. sizes/milks are supported but unused for now. See README > Editing the menu.",
-  "currency": "DZD",
-  "groups": [
-    {
-      "id": "hot",
-      "name": {
-        "fr": "Chaud",
-        "ar": "ساخن",
-        "en": "Hot"
-      },
-      "categories": ["hot", "capsules"]
-    },
-    {
-      "id": "iced",
-      "name": {
-        "fr": "Glacé",
-        "ar": "مثلج",
-        "en": "Iced"
-      },
-      "categories": ["iced-coffee", "frappuccino", "matcha"]
-    },
-    {
-      "id": "fresh",
-      "name": {
-        "fr": "Frais & fruité",
-        "ar": "منعش",
-        "en": "Fresh & fruity"
-      },
-      "categories": ["ice-tea", "juices", "smoothies", "mojito", "mocktail"]
-    },
-    {
-      "id": "milkshakes",
-      "name": {
-        "fr": "Milkshakes",
-        "ar": "ميلك شيك",
-        "en": "Milkshakes"
-      },
-      "categories": ["milkshake"]
-    },
-    {
-      "id": "sweets",
-      "name": {
-        "fr": "Douceurs",
-        "ar": "حلويات",
-        "en": "Sweets"
-      },
-      "categories": ["cakes"]
-    },
-    {
-      "id": "cans",
-      "name": {
-        "fr": "Canettes & eaux",
-        "ar": "علب ومياه",
-        "en": "Cans & water"
-      },
-      "categories": ["cans"]
-    }
-  ],
+  "_note": "PLACEHOLDER PRICES: every price below is an example until the owner confirms the real menu. Prices are in Algerian dinars (DA). See README > Editing the menu.",
+  "currency": "DA",
   "categories": [
+    { "id": "coffee", "name": { "fr": "Cafés", "ar": "القهوة", "en": "Coffee" } },
     {
-      "id": "hot",
-      "name": {
-        "fr": "Boissons chaudes",
-        "ar": "مشروبات ساخنة",
-        "en": "Hot drinks"
-      }
+      "id": "tea",
+      "name": { "fr": "Thés & autres", "ar": "شاي ومشروبات أخرى", "en": "Tea & other" }
     },
     {
-      "id": "capsules",
-      "name": {
-        "fr": "Café capsules",
-        "ar": "قهوة الكبسولات",
-        "en": "Capsule coffee"
-      }
+      "id": "cold",
+      "name": { "fr": "Boissons fraîches", "ar": "مشروبات باردة", "en": "Cold drinks" }
     },
-    {
-      "id": "iced-coffee",
-      "name": {
-        "fr": "Ice coffee & ice latte",
-        "ar": "قهوة مثلجة",
-        "en": "Iced coffee & iced latte"
-      }
-    },
-    {
-      "id": "frappuccino",
-      "name": {
-        "fr": "Frappuccino",
-        "ar": "فرابتشينو",
-        "en": "Frappuccino"
-      }
-    },
-    {
-      "id": "matcha",
-      "name": {
-        "fr": "Matcha & ube",
-        "ar": "ماتشا وأوبي",
-        "en": "Matcha & ube"
-      }
-    },
-    {
-      "id": "ice-tea",
-      "name": {
-        "fr": "Ice tea",
-        "ar": "آيس تي",
-        "en": "Iced tea"
-      }
-    },
-    {
-      "id": "juices",
-      "name": {
-        "fr": "Jus pressés",
-        "ar": "عصائر طازجة",
-        "en": "Fresh juices"
-      }
-    },
-    {
-      "id": "smoothies",
-      "name": {
-        "fr": "Smoothies",
-        "ar": "سموذي",
-        "en": "Smoothies"
-      }
-    },
-    {
-      "id": "mojito",
-      "name": {
-        "fr": "Mojitos",
-        "ar": "موهيتو",
-        "en": "Mojitos"
-      }
-    },
-    {
-      "id": "mocktail",
-      "name": {
-        "fr": "Mocktails",
-        "ar": "موكتيل",
-        "en": "Mocktails"
-      }
-    },
-    {
-      "id": "milkshake",
-      "name": {
-        "fr": "Milkshakes",
-        "ar": "ميلك شيك",
-        "en": "Milkshakes"
-      }
-    },
-    {
-      "id": "cakes",
-      "name": {
-        "fr": "Gâteaux",
-        "ar": "كعك",
-        "en": "Cakes"
-      }
-    },
-    {
-      "id": "cans",
-      "name": {
-        "fr": "Boissons fraîches",
-        "ar": "مشروبات باردة",
-        "en": "Cold drinks"
-      }
-    }
+    { "id": "bites", "name": { "fr": "Bouchées", "ar": "لقيمات وحلويات", "en": "Bites" } }
   ],
   "optionSets": {
     "sizes": [
-      {
-        "id": "S",
-        "delta": 0
-      },
-      {
-        "id": "M",
-        "delta": 50
-      },
-      {
-        "id": "L",
-        "delta": 100
-      }
+      { "id": "S", "delta": 0 },
+      { "id": "M", "delta": 50 },
+      { "id": "L", "delta": 100 }
     ],
     "milks": [
       {
         "id": "whole",
         "delta": 0,
-        "name": {
-          "fr": "Lait entier",
-          "ar": "حليب كامل الدسم",
-          "en": "Whole milk"
-        }
+        "name": { "fr": "Lait entier", "ar": "حليب كامل الدسم", "en": "Whole milk" }
       },
       {
         "id": "lactoseFree",
         "delta": 50,
-        "name": {
-          "fr": "Sans lactose",
-          "ar": "خالٍ من اللاكتوز",
-          "en": "Lactose-free"
-        }
+        "name": { "fr": "Sans lactose", "ar": "خالٍ من اللاكتوز", "en": "Lactose-free" }
       },
-      {
-        "id": "oat",
-        "delta": 80,
-        "name": {
-          "fr": "Avoine",
-          "ar": "حليب الشوفان",
-          "en": "Oat"
-        }
-      },
+      { "id": "oat", "delta": 80, "name": { "fr": "Avoine", "ar": "حليب الشوفان", "en": "Oat" } },
       {
         "id": "almond",
         "delta": 80,
-        "name": {
-          "fr": "Amande",
-          "ar": "حليب اللوز",
-          "en": "Almond"
-        }
-      }
-    ],
-    "extras": [
-      {
-        "id": "ice-cream",
-        "delta": 100,
-        "name": {
-          "fr": "Boule de glace",
-          "ar": "كرة مثلجات",
-          "en": "Scoop of ice cream"
-        }
-      },
-      {
-        "id": "banana",
-        "delta": 150,
-        "name": {
-          "fr": "Banane",
-          "ar": "موز",
-          "en": "Banana"
-        }
-      },
-      {
-        "id": "flavour",
-        "delta": 150,
-        "name": {
-          "fr": "Arôme",
-          "ar": "نكهة",
-          "en": "Flavour"
-        }
-      },
-      {
-        "id": "whipped-cream",
-        "delta": 150,
-        "name": {
-          "fr": "Chantilly",
-          "ar": "كريمة شانتيي",
-          "en": "Whipped cream"
-        }
+        "name": { "fr": "Amande", "ar": "حليب اللوز", "en": "Almond" }
       }
     ]
   },
   "items": [
     {
       "id": "espresso",
-      "category": "hot",
-      "name": {
-        "fr": "Espresso",
-        "ar": "إسبريسو",
-        "en": "Espresso"
+      "category": "coffee",
+      "name": { "fr": "Espresso", "ar": "إسبريسو", "en": "Espresso" },
+      "desc": {
+        "fr": "Court, intense, une crème noisette. La dose de base.",
+        "ar": "قصير ومركّز بطبقة كريمة بلون البندق. الجرعة الأساسية.",
+        "en": "Short, intense, hazelnut crema. The base dose."
       },
-      "price": 100,
-      "image": "img/menu/espresso",
+      "price": 150,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/espresso",
       "available": true
     },
     {
-      "id": "lungo",
-      "category": "hot",
-      "name": {
-        "fr": "Lungo",
-        "ar": "لونغو",
-        "en": "Lungo"
+      "id": "doppio",
+      "category": "coffee",
+      "name": { "fr": "Doppio", "ar": "دوبيو", "en": "Doppio" },
+      "desc": {
+        "fr": "Double espresso pour les longues journées.",
+        "ar": "إسبريسو مزدوج للأيام الطويلة.",
+        "en": "A double espresso for long days."
       },
-      "price": 100,
-      "image": "img/menu/lungo",
-      "available": true
-    },
-    {
-      "id": "double-shot",
-      "category": "hot",
-      "name": {
-        "fr": "Double shot",
-        "ar": "دبل شوت",
-        "en": "Double shot"
-      },
-      "price": 200,
-      "image": "img/menu/lungo",
+      "price": 220,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/doppio",
       "available": true
     },
     {
       "id": "americano",
-      "category": "hot",
-      "name": {
-        "fr": "Americano",
-        "ar": "أمريكانو",
-        "en": "Americano"
+      "category": "coffee",
+      "name": { "fr": "Americano", "ar": "أمريكانو", "en": "Americano" },
+      "desc": {
+        "fr": "Espresso allongé à l'eau chaude, doux et long.",
+        "ar": "إسبريسو ممدود بالماء الساخن، خفيف وطويل.",
+        "en": "Espresso lengthened with hot water, smooth and long."
       },
-      "price": 100,
-      "image": "img/menu/lungo",
-      "available": true
-    },
-    {
-      "id": "latte",
-      "category": "hot",
-      "name": {
-        "fr": "Latte",
-        "ar": "لاتيه",
-        "en": "Latte"
-      },
-      "price": 250,
-      "image": "img/menu/latte",
+      "price": 200,
+      "options": { "sizes": true, "milks": false },
+      "image": "img/americano",
       "available": true
     },
     {
       "id": "cappuccino",
-      "category": "hot",
-      "name": {
-        "fr": "Cappuccino",
-        "ar": "كابتشينو",
-        "en": "Cappuccino"
+      "category": "coffee",
+      "name": { "fr": "Cappuccino", "ar": "كابتشينو", "en": "Cappuccino" },
+      "desc": {
+        "fr": "Espresso, lait chaud et une mousse épaisse, cacao en option.",
+        "ar": "إسبريسو وحليب ساخن ورغوة كثيفة، مع الكاكاو حسب الرغبة.",
+        "en": "Espresso, steamed milk and thick foam, cocoa on request."
+      },
+      "price": 280,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/cappuccino",
+      "available": true
+    },
+    {
+      "id": "latte",
+      "category": "coffee",
+      "name": { "fr": "Latte", "ar": "لاتيه", "en": "Latte" },
+      "desc": {
+        "fr": "Beaucoup de lait, un espresso, une fine couche de mousse.",
+        "ar": "حليب وفير مع إسبريسو وطبقة رقيقة من الرغوة.",
+        "en": "Plenty of milk, one espresso, a thin layer of foam."
       },
       "price": 300,
-      "image": "img/menu/cappuccino",
+      "options": { "sizes": true, "milks": true },
+      "image": "img/latte",
+      "available": true
+    },
+    {
+      "id": "spanish-latte",
+      "category": "coffee",
+      "name": { "fr": "Spanish latte", "ar": "لاتيه إسباني", "en": "Spanish latte" },
+      "desc": {
+        "fr": "Latte adouci au lait concentré sucré.",
+        "ar": "لاتيه محلّى بالحليب المكثّف.",
+        "en": "Latte sweetened with condensed milk."
+      },
+      "price": 350,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/spanish-latte",
       "available": true
     },
     {
       "id": "mocha",
-      "category": "hot",
-      "name": {
-        "fr": "Mocha",
-        "ar": "موكا",
-        "en": "Mocha"
+      "category": "coffee",
+      "name": { "fr": "Mocha", "ar": "موكا", "en": "Mocha" },
+      "desc": {
+        "fr": "Espresso, chocolat noir fondu et lait chaud.",
+        "ar": "إسبريسو مع شوكولاتة داكنة ذائبة وحليب ساخن.",
+        "en": "Espresso, melted dark chocolate and steamed milk."
       },
       "price": 350,
-      "image": "img/menu/mocha",
+      "options": { "sizes": true, "milks": true },
+      "image": "img/mocha",
       "available": true
     },
     {
-      "id": "spanish-coffee",
-      "category": "hot",
-      "name": {
-        "fr": "Spanish coffee",
-        "ar": "قهوة إسبانية",
-        "en": "Spanish coffee"
+      "id": "caramel-macchiato",
+      "category": "coffee",
+      "name": { "fr": "Caramel macchiato", "ar": "كراميل ماكياتو", "en": "Caramel macchiato" },
+      "desc": {
+        "fr": "Lait vanillé, espresso versé dessus, filet de caramel.",
+        "ar": "حليب بالفانيليا يُسكب فوقه الإسبريسو مع خيط من الكراميل.",
+        "en": "Vanilla milk, espresso poured on top, caramel drizzle."
       },
-      "price": 350,
-      "image": "img/menu/spanish-coffee",
+      "price": 380,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/caramel-macchiato",
       "available": true
     },
     {
-      "id": "pistachio-coffee",
-      "category": "hot",
-      "name": {
-        "fr": "Pistachio coffee",
-        "ar": "قهوة بالفستق",
-        "en": "Pistachio coffee"
+      "id": "mint-tea",
+      "category": "tea",
+      "name": { "fr": "Thé à la menthe", "ar": "شاي بالنعناع", "en": "Mint tea" },
+      "desc": {
+        "fr": "Thé vert et menthe fraîche, servi comme à la maison.",
+        "ar": "شاي أخضر بالنعناع الطازج، كما في البيت.",
+        "en": "Green tea and fresh mint, served like at home."
+      },
+      "price": 150,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/mint-tea",
+      "available": true
+    },
+    {
+      "id": "matcha-latte",
+      "category": "tea",
+      "name": { "fr": "Matcha latte", "ar": "ماتشا لاتيه", "en": "Matcha latte" },
+      "desc": {
+        "fr": "Matcha fouetté et lait chaud, doux et végétal.",
+        "ar": "ماتشا مخفوقة مع حليب ساخن، ناعمة بنكهة عشبية.",
+        "en": "Whisked matcha and steamed milk, soft and grassy."
+      },
+      "price": 450,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/matcha-latte",
+      "available": true
+    },
+    {
+      "id": "hot-chocolate",
+      "category": "tea",
+      "name": { "fr": "Chocolat chaud", "ar": "شوكولاتة ساخنة", "en": "Hot chocolate" },
+      "desc": {
+        "fr": "Chocolat fondu, lait mousseux. Pour les soirées fraîches.",
+        "ar": "شوكولاتة ذائبة وحليب برغوة. للأمسيات الباردة.",
+        "en": "Melted chocolate, frothy milk. For cool evenings."
       },
       "price": 300,
-      "image": "img/menu/pistachio-coffee",
+      "options": { "sizes": true, "milks": true },
+      "image": "img/hot-chocolate",
       "available": true
     },
     {
-      "id": "chocolat-chaud",
-      "category": "hot",
-      "name": {
-        "fr": "Chocolat chaud",
-        "ar": "شوكولاتة ساخنة",
-        "en": "Hot chocolate"
+      "id": "chai-latte",
+      "category": "tea",
+      "name": { "fr": "Chai latte", "ar": "تشاي لاتيه", "en": "Chai latte" },
+      "desc": {
+        "fr": "Thé noir aux épices, cannelle et cardamome.",
+        "ar": "شاي أسود بالتوابل والقرفة والهيل.",
+        "en": "Spiced black tea, cinnamon and cardamom."
       },
-      "price": 350,
-      "image": "img/menu/chocolat-chaud",
+      "price": 380,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/chai-latte",
       "available": true
     },
     {
-      "id": "lait-de-poule",
-      "category": "hot",
-      "name": {
-        "fr": "Lait de poule",
-        "ar": "حليب بالبيض",
-        "en": "Eggnog"
+      "id": "iced-latte",
+      "category": "cold",
+      "name": { "fr": "Iced latte", "ar": "آيس لاتيه", "en": "Iced latte" },
+      "desc": {
+        "fr": "Espresso sur glace et lait froid.",
+        "ar": "إسبريسو على الثلج مع حليب بارد.",
+        "en": "Espresso over ice and cold milk."
+      },
+      "price": 380,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/iced-latte",
+      "available": true
+    },
+    {
+      "id": "green-cooler",
+      "category": "cold",
+      "name": { "fr": "Green cooler", "ar": "المنعش الأخضر", "en": "Green cooler" },
+      "desc": {
+        "fr": "Concombre, citron vert et menthe sur glace pilée.",
+        "ar": "خيار وليمون أخضر ونعناع على الثلج المجروش.",
+        "en": "Cucumber, lime and mint over crushed ice."
+      },
+      "price": 400,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/green-cooler",
+      "available": true
+    },
+    {
+      "id": "caramel-frappe",
+      "category": "cold",
+      "name": { "fr": "Frappé caramel", "ar": "فرابيه كراميل", "en": "Caramel frappé" },
+      "desc": {
+        "fr": "Café glacé mixé, caramel et chantilly.",
+        "ar": "قهوة مثلّجة مخفوقة مع الكراميل والكريمة.",
+        "en": "Blended iced coffee, caramel and whipped cream."
       },
       "price": 450,
-      "image": "img/menu/lait-de-poule",
+      "options": { "sizes": true, "milks": true },
+      "image": "img/caramel-frappe",
       "available": true
     },
     {
-      "id": "the-infusion",
-      "category": "hot",
-      "name": {
-        "fr": "Thé infusion",
-        "ar": "شاي منقوع",
-        "en": "Infused tea"
-      },
-      "price": 150,
-      "image": "img/menu/the-infusion",
-      "available": true
-    },
-    {
-      "id": "the-lipton",
-      "category": "hot",
-      "name": {
-        "fr": "Thé Lipton",
-        "ar": "شاي ليبتون",
-        "en": "Lipton tea"
-      },
-      "price": 300,
-      "image": "img/menu/the-lipton",
-      "available": true
-    },
-    {
-      "id": "tisane",
-      "category": "hot",
-      "name": {
-        "fr": "Tisane",
-        "ar": "شاي أعشاب",
-        "en": "Herbal tea"
-      },
-      "price": 150,
-      "image": "img/menu/tisane",
-      "available": true
-    },
-    {
-      "id": "caps",
-      "category": "capsules",
-      "name": {
-        "fr": "Caps",
-        "ar": "كابس",
-        "en": "Caps"
-      },
-      "price": 150,
-      "image": "img/menu/caps",
-      "available": true
-    },
-    {
-      "id": "l-or",
-      "category": "capsules",
-      "name": {
-        "fr": "L'Or",
-        "ar": "لور",
-        "en": "L'Or"
+      "id": "lemonade",
+      "category": "cold",
+      "name": { "fr": "Citronnade maison", "ar": "ليموناضة منزلية", "en": "House lemonade" },
+      "desc": {
+        "fr": "Citrons pressés, un peu de sucre, beaucoup de glace.",
+        "ar": "ليمون معصور وقليل من السكر وكثير من الثلج.",
+        "en": "Pressed lemons, a little sugar, lots of ice."
       },
       "price": 250,
-      "image": "img/menu/caps",
+      "options": { "sizes": false, "milks": false },
+      "image": "img/lemonade",
       "available": true
     },
     {
-      "id": "ice-coffee-caramel",
-      "category": "iced-coffee",
-      "name": {
-        "fr": "Ice coffee caramel",
-        "ar": "قهوة مثلجة بالكراميل",
-        "en": "Caramel iced coffee"
+      "id": "pancakes",
+      "category": "bites",
+      "name": { "fr": "Pancakes Doza", "ar": "بان كيك دوزا", "en": "Doza pancakes" },
+      "desc": {
+        "fr": "Pile généreuse, chocolat, noix, banane et pistache.",
+        "ar": "طبقات سخية بالشوكولاتة والجوز والموز والفستق.",
+        "en": "A generous stack, chocolate, walnuts, banana and pistachio."
       },
-      "price": 400,
-      "image": "img/menu/ice-coffee-caramel",
+      "price": 750,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/pancakes",
       "available": true
     },
     {
-      "id": "ice-coffee-vanille",
-      "category": "iced-coffee",
-      "name": {
-        "fr": "Ice coffee vanille",
-        "ar": "قهوة مثلجة بالفانيليا",
-        "en": "Vanilla iced coffee"
+      "id": "croissant",
+      "category": "bites",
+      "name": { "fr": "Croissant au beurre", "ar": "كرواسون بالزبدة", "en": "Butter croissant" },
+      "desc": {
+        "fr": "Feuilleté du matin, à tremper ou pas.",
+        "ar": "مورق الصباح، يُغمس أو لا.",
+        "en": "Morning layers, for dunking or not."
       },
-      "price": 400,
-      "image": "img/menu/ice-coffee-vanille",
+      "price": 120,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/croissant",
       "available": true
     },
     {
-      "id": "ice-coffee-noisette",
-      "category": "iced-coffee",
-      "name": {
-        "fr": "Ice coffee noisette",
-        "ar": "قهوة مثلجة بالبندق",
-        "en": "Hazelnut iced coffee"
+      "id": "pain-au-chocolat",
+      "category": "bites",
+      "name": { "fr": "Pain au chocolat", "ar": "بان أو شوكولا", "en": "Pain au chocolat" },
+      "desc": {
+        "fr": "Deux barres de chocolat noir dans une pâte feuilletée.",
+        "ar": "قطعتان من الشوكولاتة الداكنة في عجينة مورقة.",
+        "en": "Two bars of dark chocolate in flaky pastry."
       },
-      "price": 400,
-      "image": "img/menu/ice-coffee-noisette",
+      "price": 140,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/pain-au-chocolat",
       "available": true
     },
     {
-      "id": "ice-coffee-chocolat",
-      "category": "iced-coffee",
-      "name": {
-        "fr": "Ice coffee chocolat",
-        "ar": "قهوة مثلجة بالشوكولاتة",
-        "en": "Chocolate iced coffee"
+      "id": "cookie",
+      "category": "bites",
+      "name": { "fr": "Cookie pépites", "ar": "كوكيز بالشوكولاتة", "en": "Chocolate chip cookie" },
+      "desc": {
+        "fr": "Bords croustillants, cœur fondant.",
+        "ar": "أطراف مقرمشة وقلب طري.",
+        "en": "Crisp edges, soft centre."
       },
-      "price": 450,
-      "image": "img/menu/ice-coffee-chocolat",
-      "available": true
-    },
-    {
-      "id": "ice-coffee-pistache",
-      "category": "iced-coffee",
-      "name": {
-        "fr": "Ice coffee pistache",
-        "ar": "قهوة مثلجة بالفستق",
-        "en": "Pistachio iced coffee"
-      },
-      "price": 500,
-      "image": "img/menu/ice-coffee-pistache",
-      "available": true
-    },
-    {
-      "id": "frappuccino-vanille",
-      "category": "frappuccino",
-      "name": {
-        "fr": "Frappuccino vanille",
-        "ar": "فرابتشينو فانيليا",
-        "en": "Vanilla frappuccino"
-      },
-      "price": 450,
-      "image": "img/menu/frappuccino-vanille",
-      "available": true
-    },
-    {
-      "id": "frappuccino-caramel",
-      "category": "frappuccino",
-      "name": {
-        "fr": "Frappuccino caramel",
-        "ar": "فرابتشينو كراميل",
-        "en": "Caramel frappuccino"
-      },
-      "price": 450,
-      "image": "img/menu/frappuccino-caramel",
-      "available": true
-    },
-    {
-      "id": "frappuccino-noisette",
-      "category": "frappuccino",
-      "name": {
-        "fr": "Frappuccino noisette",
-        "ar": "فرابتشينو بندق",
-        "en": "Hazelnut frappuccino"
-      },
-      "price": 450,
-      "image": "img/menu/frappuccino-noisette",
-      "available": true
-    },
-    {
-      "id": "frappuccino-fruits-rouges",
-      "category": "frappuccino",
-      "name": {
-        "fr": "Frappuccino fruits rouges",
-        "ar": "فرابتشينو فواكه حمراء",
-        "en": "Red berry frappuccino"
-      },
-      "price": 450,
-      "image": "img/menu/frappuccino-fruits-rouges",
-      "available": true
-    },
-    {
-      "id": "matcha-ube-classique",
-      "category": "matcha",
-      "name": {
-        "fr": "Matcha / ube classique",
-        "ar": "ماتشا / أوبي كلاسيك",
-        "en": "Classic matcha / ube"
-      },
-      "price": 550,
-      "image": "img/menu/matcha-ube-classique",
-      "available": true
-    },
-    {
-      "id": "matcha-ube-fraise",
-      "category": "matcha",
-      "name": {
-        "fr": "Matcha / ube fraise",
-        "ar": "ماتشا / أوبي بالفراولة",
-        "en": "Strawberry matcha / ube"
-      },
-      "price": 650,
-      "image": "img/menu/matcha-ube-fraise",
-      "available": true
-    },
-    {
-      "id": "matcha-ube-fruits-rouges",
-      "category": "matcha",
-      "name": {
-        "fr": "Matcha / ube fruits rouges",
-        "ar": "ماتشا / أوبي بالفواكه الحمراء",
-        "en": "Red berry matcha / ube"
-      },
-      "price": 650,
-      "image": "img/menu/matcha-ube-fruits-rouges",
-      "available": true
-    },
-    {
-      "id": "ice-tea-citron",
-      "category": "ice-tea",
-      "name": {
-        "fr": "Ice tea citron",
-        "ar": "آيس تي ليمون",
-        "en": "Lemon iced tea"
-      },
-      "price": 400,
-      "image": "img/menu/ice-tea-citron",
-      "available": true
-    },
-    {
-      "id": "ice-tea-peche",
-      "category": "ice-tea",
-      "name": {
-        "fr": "Ice tea pêche",
-        "ar": "آيس تي خوخ",
-        "en": "Peach iced tea"
-      },
-      "price": 450,
-      "image": "img/menu/ice-tea-peche",
-      "available": true
-    },
-    {
-      "id": "ice-tea-mango",
-      "category": "ice-tea",
-      "name": {
-        "fr": "Ice tea mangue",
-        "ar": "آيس تي مانجو",
-        "en": "Mango iced tea"
-      },
-      "price": 450,
-      "image": "img/menu/ice-tea-mango",
-      "available": true
-    },
-    {
-      "id": "ice-tea-pasteque",
-      "category": "ice-tea",
-      "name": {
-        "fr": "Ice tea pastèque",
-        "ar": "آيس تي بطيخ",
-        "en": "Watermelon iced tea"
-      },
-      "price": 450,
-      "image": "img/menu/ice-tea-pasteque",
-      "available": true
-    },
-    {
-      "id": "ice-tea-kiwi",
-      "category": "ice-tea",
-      "name": {
-        "fr": "Ice tea kiwi",
-        "ar": "آيس تي كيوي",
-        "en": "Kiwi iced tea"
-      },
-      "price": 450,
-      "image": "img/menu/ice-tea-kiwi",
-      "available": true
-    },
-    {
-      "id": "ice-tea-fruits-rouges",
-      "category": "ice-tea",
-      "name": {
-        "fr": "Ice tea fruits rouges",
-        "ar": "آيس تي فواكه حمراء",
-        "en": "Red berry iced tea"
-      },
-      "price": 450,
-      "image": "img/menu/ice-tea-fruits-rouges",
-      "available": true
-    },
-    {
-      "id": "ice-tea-tropical",
-      "category": "ice-tea",
-      "name": {
-        "fr": "Ice tea tropical",
-        "ar": "آيس تي استوائي",
-        "en": "Tropical iced tea"
-      },
-      "price": 500,
-      "image": "img/menu/ice-tea-tropical",
-      "available": true
-    },
-    {
-      "id": "jus-d-orange",
-      "category": "juices",
-      "name": {
-        "fr": "Jus d'orange",
-        "ar": "عصير برتقال",
-        "en": "Orange juice"
-      },
-      "price": 350,
-      "image": "img/menu/jus-d-orange",
-      "available": true
-    },
-    {
-      "id": "jus-de-citron",
-      "category": "juices",
-      "name": {
-        "fr": "Jus de citron",
-        "ar": "عصير ليمون",
-        "en": "Lemon juice"
-      },
-      "price": 350,
-      "image": "img/menu/jus-de-citron",
-      "available": true
-    },
-    {
-      "id": "citronnade",
-      "category": "juices",
-      "name": {
-        "fr": "Citronnade",
-        "ar": "ليموناضة",
-        "en": "Lemonade"
-      },
-      "price": 400,
-      "image": "img/menu/citronnade",
-      "available": true
-    },
-    {
-      "id": "cocktail",
-      "category": "juices",
-      "name": {
-        "fr": "Cocktail de fruits",
-        "ar": "كوكتيل فواكه",
-        "en": "Fruit cocktail"
-      },
-      "price": 500,
-      "image": "img/menu/cocktail",
-      "available": true
-    },
-    {
-      "id": "smoothie-tropical",
-      "category": "smoothies",
-      "name": {
-        "fr": "Smoothie tropical",
-        "ar": "سموذي استوائي",
-        "en": "Tropical smoothie"
-      },
-      "price": 450,
-      "image": "img/menu/smoothie-tropical",
-      "available": true
-    },
-    {
-      "id": "smoothie-blueberry",
-      "category": "smoothies",
-      "name": {
-        "fr": "Smoothie myrtille",
-        "ar": "سموذي توت أزرق",
-        "en": "Blueberry smoothie"
-      },
-      "price": 450,
-      "image": "img/menu/smoothie-tropical",
-      "available": true
-    },
-    {
-      "id": "smoothie-fruits-rouges",
-      "category": "smoothies",
-      "name": {
-        "fr": "Smoothie fruits rouges",
-        "ar": "سموذي فواكه حمراء",
-        "en": "Red berry smoothie"
-      },
-      "price": 450,
-      "image": "img/menu/smoothie-tropical",
-      "available": true
-    },
-    {
-      "id": "smoothie-fraise",
-      "category": "smoothies",
-      "name": {
-        "fr": "Smoothie fraise",
-        "ar": "سموذي فراولة",
-        "en": "Strawberry smoothie"
-      },
-      "price": 500,
-      "image": "img/menu/smoothie-tropical",
-      "available": true
-    },
-    {
-      "id": "smoothie-banane",
-      "category": "smoothies",
-      "name": {
-        "fr": "Smoothie banane",
-        "ar": "سموذي موز",
-        "en": "Banana smoothie"
-      },
-      "price": 500,
-      "image": "img/menu/smoothie-tropical",
-      "available": true
-    },
-    {
-      "id": "mojito-virgin",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito virgin",
-        "ar": "موهيتو فيرجن",
-        "en": "Virgin mojito"
-      },
-      "price": 400,
-      "image": "img/menu/mojito-virgin",
-      "available": true
-    },
-    {
-      "id": "mojito-classique",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito classique",
-        "ar": "موهيتو كلاسيك",
-        "en": "Classic mojito"
-      },
-      "price": 450,
-      "image": "img/menu/mojito-classique",
-      "available": true
-    },
-    {
-      "id": "mojito-peche",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito pêche",
-        "ar": "موهيتو خوخ",
-        "en": "Peach mojito"
-      },
-      "price": 450,
-      "image": "img/menu/mojito-peche",
-      "available": true
-    },
-    {
-      "id": "mojito-red",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito red",
-        "ar": "موهيتو ريد",
-        "en": "Red mojito"
-      },
-      "price": 450,
-      "image": "img/menu/mojito-red",
-      "available": true
-    },
-    {
-      "id": "mojito-blue",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito blue",
-        "ar": "موهيتو بلو",
-        "en": "Blue mojito"
-      },
-      "price": 450,
-      "image": "img/menu/mojito-blue",
-      "available": true
-    },
-    {
-      "id": "mojito-mango",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito mangue",
-        "ar": "موهيتو مانجو",
-        "en": "Mango mojito"
-      },
-      "price": 450,
-      "image": "img/menu/mojito-mango",
-      "available": true
-    },
-    {
-      "id": "mojito-pasteque",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito pastèque",
-        "ar": "موهيتو بطيخ",
-        "en": "Watermelon mojito"
-      },
-      "price": 450,
-      "image": "img/menu/mojito-pasteque",
-      "available": true
-    },
-    {
-      "id": "mojito-fruit-rouge",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito fruits rouges",
-        "ar": "موهيتو فواكه حمراء",
-        "en": "Red berry mojito"
-      },
-      "price": 450,
-      "image": "img/menu/mojito-fruit-rouge",
-      "available": true
-    },
-    {
-      "id": "mojito-energy",
-      "category": "mojito",
-      "name": {
-        "fr": "Mojito energy",
-        "ar": "موهيتو إنرجي",
-        "en": "Energy mojito"
-      },
-      "price": 550,
-      "image": "img/menu/mojito-energy",
-      "available": true
-    },
-    {
-      "id": "mocktail-sunset",
-      "category": "mocktail",
-      "name": {
-        "fr": "Mocktail Sunset",
-        "ar": "موكتيل سانست",
-        "en": "Sunset mocktail"
-      },
-      "price": 500,
-      "image": "img/menu/mocktail-sunset",
-      "available": true
-    },
-    {
-      "id": "mocktail-pina-colada",
-      "category": "mocktail",
-      "name": {
-        "fr": "Mocktail Piña Colada",
-        "ar": "موكتيل بينا كولادا",
-        "en": "Piña Colada mocktail"
-      },
-      "price": 500,
-      "image": "img/menu/mocktail-pina-colada",
-      "available": true
-    },
-    {
-      "id": "mocktail-pink-lady",
-      "category": "mocktail",
-      "name": {
-        "fr": "Mocktail Pink Lady",
-        "ar": "موكتيل بينك ليدي",
-        "en": "Pink Lady mocktail"
-      },
-      "price": 500,
-      "image": "img/menu/mocktail-pink-lady",
-      "available": true
-    },
-    {
-      "id": "mocktail-blue-lagoon",
-      "category": "mocktail",
-      "name": {
-        "fr": "Mocktail Blue Lagoon",
-        "ar": "موكتيل بلو لاغون",
-        "en": "Blue Lagoon mocktail"
-      },
-      "price": 500,
-      "image": "img/menu/mocktail-blue-lagoon",
-      "available": true
-    },
-    {
-      "id": "mocktail-bora-bora",
-      "category": "mocktail",
-      "name": {
-        "fr": "Mocktail Bora Bora",
-        "ar": "موكتيل بورا بورا",
-        "en": "Bora Bora mocktail"
-      },
-      "price": 500,
-      "image": "img/menu/mocktail-bora-bora",
-      "available": true
-    },
-    {
-      "id": "milkshake-chocolat",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake chocolat",
-        "ar": "ميلك شيك شوكولاتة",
-        "en": "Chocolate milkshake"
-      },
-      "price": 450,
-      "image": "img/menu/milkshake-chocolat",
-      "available": true
-    },
-    {
-      "id": "milkshake-banane",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake banane",
-        "ar": "ميلك شيك موز",
-        "en": "Banana milkshake"
-      },
-      "price": 450,
-      "image": "img/menu/milkshake-banane",
-      "available": true
-    },
-    {
-      "id": "milkshake-caramel",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake caramel",
-        "ar": "ميلك شيك كراميل",
-        "en": "Caramel milkshake"
-      },
-      "price": 500,
-      "image": "img/menu/milkshake-caramel",
-      "available": true
-    },
-    {
-      "id": "milkshake-vanille",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake vanille",
-        "ar": "ميلك شيك فانيليا",
-        "en": "Vanilla milkshake"
-      },
-      "price": 500,
-      "image": "img/menu/milkshake-vanille",
-      "available": true
-    },
-    {
-      "id": "milkshake-noisette",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake noisette",
-        "ar": "ميلك شيك بندق",
-        "en": "Hazelnut milkshake"
-      },
-      "price": 500,
-      "image": "img/menu/milkshake-noisette",
-      "available": true
-    },
-    {
-      "id": "milkshake-pistache",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake pistache",
-        "ar": "ميلك شيك فستق",
-        "en": "Pistachio milkshake"
-      },
-      "price": 500,
-      "image": "img/menu/milkshake-pistache",
-      "available": true
-    },
-    {
-      "id": "milkshake-cookies",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake cookies",
-        "ar": "ميلك شيك كوكيز",
-        "en": "Cookies milkshake"
-      },
-      "price": 500,
-      "image": "img/menu/milkshake-cookies",
-      "available": true
-    },
-    {
-      "id": "milkshake-nutella",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake Nutella",
-        "ar": "ميلك شيك نوتيلا",
-        "en": "Nutella milkshake"
-      },
-      "price": 550,
-      "image": "img/menu/milkshake-nutella",
-      "available": true
-    },
-    {
-      "id": "milkshake-lotus",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake Lotus",
-        "ar": "ميلك شيك لوتس",
-        "en": "Lotus milkshake"
-      },
-      "price": 600,
-      "image": "img/menu/milkshake-lotus",
-      "available": true
-    },
-    {
-      "id": "milkshake-oreo",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake Oreo",
-        "ar": "ميلك شيك أوريو",
-        "en": "Oreo milkshake"
-      },
-      "price": 600,
-      "image": "img/menu/milkshake-oreo",
-      "available": true
-    },
-    {
-      "id": "milkshake-bueno",
-      "category": "milkshake",
-      "name": {
-        "fr": "Milkshake Bueno",
-        "ar": "ميلك شيك بوينو",
-        "en": "Bueno milkshake"
-      },
-      "price": 600,
-      "image": "img/menu/milkshake-bueno",
-      "available": true
-    },
-    {
-      "id": "cookies",
-      "category": "cakes",
-      "name": {
-        "fr": "Cookies",
-        "ar": "كوكيز",
-        "en": "Cookies"
-      },
-      "price": 250,
-      "options": {
-        "extras": true
-      },
-      "image": "img/menu/cookies",
-      "available": true
-    },
-    {
-      "id": "fondant",
-      "category": "cakes",
-      "name": {
-        "fr": "Fondant au chocolat",
-        "ar": "فوندان بالشوكولاتة",
-        "en": "Chocolate fondant"
-      },
-      "price": 350,
-      "options": {
-        "extras": true
-      },
-      "image": "img/menu/fondant",
-      "available": true
-    },
-    {
-      "id": "brownies",
-      "category": "cakes",
-      "name": {
-        "fr": "Brownies",
-        "ar": "براونيز",
-        "en": "Brownies"
-      },
-      "price": 350,
-      "options": {
-        "extras": true
-      },
-      "image": "img/menu/brownies",
+      "price": 200,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/cookie",
       "available": true
     },
     {
       "id": "tiramisu",
-      "category": "cakes",
-      "name": {
-        "fr": "Tiramisu",
-        "ar": "تيراميسو",
-        "en": "Tiramisu"
+      "category": "bites",
+      "name": { "fr": "Tiramisu", "ar": "تيراميسو", "en": "Tiramisu" },
+      "desc": {
+        "fr": "Mascarpone, biscuits imbibés d'espresso, cacao.",
+        "ar": "ماسكاربوني وبسكويت مشبّع بالإسبريسو وكاكاو.",
+        "en": "Mascarpone, espresso-soaked biscuits, cocoa."
       },
-      "price": 450,
-      "options": {
-        "extras": true
-      },
-      "image": "img/menu/tiramisu",
-      "available": true
-    },
-    {
-      "id": "matilda",
-      "category": "cakes",
-      "name": {
-        "fr": "Matilda",
-        "ar": "كعكة ماتيلدا",
-        "en": "Matilda cake"
-      },
-      "price": 500,
-      "options": {
-        "extras": true
-      },
-      "image": "img/menu/matilda",
-      "available": true
-    },
-    {
-      "id": "eau-minerale",
-      "category": "cans",
-      "name": {
-        "fr": "Eau minérale",
-        "ar": "مياه معدنية",
-        "en": "Still water"
-      },
-      "price": 50,
-      "image": "img/menu/eau-minerale",
-      "available": true
-    },
-    {
-      "id": "eau-petillante",
-      "category": "cans",
-      "name": {
-        "fr": "Eau pétillante",
-        "ar": "مياه غازية",
-        "en": "Sparkling water"
-      },
-      "price": 100,
-      "image": "img/menu/eau-petillante",
-      "available": true
-    },
-    {
-      "id": "soda",
-      "category": "cans",
-      "name": {
-        "fr": "Soda",
-        "ar": "مشروب غازي",
-        "en": "Soda"
-      },
-      "price": 150,
-      "image": "img/menu/soda",
-      "available": true
-    },
-    {
-      "id": "jus-canettes",
-      "category": "cans",
-      "name": {
-        "fr": "Jus en canette",
-        "ar": "عصير معلب",
-        "en": "Canned juice"
-      },
-      "price": 150,
-      "image": "img/menu/jus-canettes",
-      "available": true
-    },
-    {
-      "id": "orangina",
-      "category": "cans",
-      "name": {
-        "fr": "Orangina",
-        "ar": "أورنجينا",
-        "en": "Orangina"
-      },
-      "price": 200,
-      "image": "img/menu/orangina",
-      "available": true
-    },
-    {
-      "id": "red-bull",
-      "category": "cans",
-      "name": {
-        "fr": "Red Bull",
-        "ar": "ريد بول",
-        "en": "Red Bull"
-      },
-      "price": 750,
-      "image": "img/menu/red-bull",
-      "available": true
-    },
-    {
-      "id": "monster",
-      "category": "cans",
-      "name": {
-        "fr": "Monster",
-        "ar": "مونستر",
-        "en": "Monster"
-      },
-      "price": 900,
-      "image": "img/menu/monster",
-      "available": true
+      "price": 400,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/tiramisu",
+      "available": false
     }
   ]
 }

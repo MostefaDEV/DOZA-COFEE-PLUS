@@ -40,31 +40,26 @@ Le compte Instagram `doza.coffee` est une supposition : vérifiez qu'il s'agit b
 
 Tout se trouve dans `src/data/menu.json`.
 
-La carte actuelle reprend les articles et les prix de la page Doza sur Yassir (relevés le 13 décembre 2026). Les prix en salle peuvent différer : vérifiez-les.
-
-- `groups` : les onglets du site (Chaud, Glacé, Frais & fruité…). Chaque onglet regroupe une ou plusieurs `categories`. L'ordre du fichier est l'ordre d'affichage ; le premier onglet est celui ouvert au chargement.
-- `categories` : les rubriques de la carte (Boissons chaudes, Gâteaux…), avec leur nom dans les trois langues.
-- `optionSets.extras` : les suppléments (boule de glace, banane, arôme, chantilly) et leur prix.
-- `optionSets.sizes` / `optionSets.milks` : tailles et laits, non utilisés pour l'instant.
+- `categories` : les onglets (Cafés, Thés, Boissons fraîches, Bouchées). L'ordre du fichier est l'ordre d'affichage.
+- `optionSets.sizes` : le supplément de chaque taille. `"delta": 50` signifie +50 DA par rapport au prix de base (taille S).
+- `optionSets.milks` : les laits proposés et leur supplément.
 - `items` : un article par bloc :
 
 ```json
 {
-  "id": "tiramisu",
-  "category": "cakes",
-  "name": { "fr": "Tiramisu", "ar": "تيراميسو", "en": "Tiramisu" },
+  "id": "latte",
+  "category": "coffee",
+  "name": { "fr": "Latte", "ar": "لاتيه", "en": "Latte" },
   "desc": { "fr": "…", "ar": "…", "en": "…" },
-  "price": 450,
-  "options": { "extras": true },
-  "image": "img/menu/tiramisu",
+  "price": 300,
+  "options": { "sizes": true, "milks": true },
+  "image": "img/latte",
   "available": true
 }
 ```
 
 - `price` : un nombre entier en dinars, sans « DA » (le site ajoute « DA » et l'espace des milliers).
-- `desc` : facultatif. Sans description, la fiche n'affiche que le nom et le prix.
-- `options.extras` : `true` pour proposer les suppléments dans la fiche (`sizes` et `milks` fonctionnent de la même façon).
-- `image` : la photo `public/assets/img/menu/<nom>.webp` (sans extension). Plusieurs articles peuvent partager une photo. Sans photo, un disque neutre s'affiche.
+- `options.sizes` / `options.milks` : `true` pour afficher le choix de taille ou de lait dans la fiche.
 - `available: false` : l'article reste visible, grisé, avec la mention « Indisponible ».
 - `id` : unique, en minuscules, sans espace. Il sert aussi pour les favoris des visiteurs.
 - Pour ajouter un article, copiez un bloc existant, changez l'`id` et remplissez les trois langues.
@@ -172,17 +167,12 @@ The Instagram handle `doza.coffee` is a guess: check that it is yours. For photo
 
 Everything is in `src/data/menu.json`.
 
-The current menu uses the items and prices from Doza's Yassir page (taken on 13 December 2026). In-shop prices may differ: check them.
-
-- `groups`: the site's tabs (Hot, Iced, Fresh & fruity…). Each tab gathers one or more `categories`. File order is display order; the first tab is the one open on load.
-- `categories`: the menu sections (Hot drinks, Cakes…), named in all three languages.
-- `optionSets.extras`: the extras (ice-cream scoop, banana, flavour, whipped cream) and their prices.
-- `optionSets.sizes` / `optionSets.milks`: sizes and milks, not used for now.
+- `categories`: the tabs (Coffee, Tea, Cold drinks, Bites). File order is display order.
+- `optionSets.sizes`: the extra charge per size. `"delta": 50` means +50 DA on top of the base price (size S).
+- `optionSets.milks`: the milks on offer and their extra charge.
 - `items`: one block per item (see the example in the French section above).
 - `price`: a whole number in dinars, without "DA" (the site adds "DA" and the thousands space).
-- `desc`: optional. Without one, the sheet shows only the name and price.
-- `options.extras`: `true` to offer the extras in the item sheet (`sizes` and `milks` work the same way).
-- `image`: the photo `public/assets/img/menu/<name>.webp` (no extension). Several items can share one photo. With no photo, a plain disc is shown.
+- `options.sizes` / `options.milks`: `true` to show the size or milk choice in the item sheet.
 - `available: false`: the item stays listed, greyed out, marked "Unavailable".
 - `id`: unique, lowercase, no spaces. Visitors' favourites are saved under it.
 - To add an item, copy an existing block, change the `id` and fill in all three languages.

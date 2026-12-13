@@ -1,7 +1,0 @@
-node_modules
-dist
-dist-ssr
-public/assets/opt
-src/data/images.generated.json
-.lighthouse
-*.log

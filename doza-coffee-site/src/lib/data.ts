@@ -1,6 +1,6 @@
 /**
  * Typed access to the editable JSON files in src/data.
- * menu.json comes from the Yassir listing (check in-shop prices); drinkBuilder.json add-on prices are examples.
+ * NOTE: prices in menu.json and drinkBuilder.json are PLACEHOLDERS until the owner confirms them.
  */
 import menuJson from '../data/menu.json';
 import shopJson from '../data/shop.json';
@@ -14,26 +14,20 @@ export type MenuItem = {
   id: string;
   category: string;
   name: L10n;
-  /** Optional short description, in the three languages. */
-  desc?: L10n;
+  desc: L10n;
   price: number;
-  /** Which option sets the item offers (all optional, default off). */
-  options?: { sizes?: boolean; milks?: boolean; extras?: boolean };
+  options: { sizes: boolean; milks: boolean };
   image: string;
   available: boolean;
 };
 export type Category = { id: string; name: L10n };
-/** A menu tab: shows the listed categories, each under its own heading. */
-export type MenuGroup = { id: string; name: L10n; categories: string[] };
 export type SizeOption = { id: 'S' | 'M' | 'L'; delta: number };
-export type ExtraOption = { id: string; delta: number; name: L10n };
-export type MilkOption = ExtraOption;
+export type MilkOption = { id: string; delta: number; name: L10n };
 
 export const menu = menuJson as unknown as {
   currency: string;
-  groups: MenuGroup[];
   categories: Category[];
-  optionSets: { sizes: SizeOption[]; milks: MilkOption[]; extras: ExtraOption[] };
+  optionSets: { sizes: SizeOption[]; milks: MilkOption[] };
   items: MenuItem[];
 };
 

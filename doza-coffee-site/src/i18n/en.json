@@ -4,12 +4,7 @@
     "description": "Doza Coffee, Annaba's coffee shop: espresso, lattes, cold drinks and pancakes. Order from your table with the QR code. Opening hours, address and menu.",
     "ogLocale": "en_US"
   },
-  "lang": {
-    "fr": "Français",
-    "ar": "العربية",
-    "en": "English",
-    "label": "Language"
-  },
+  "lang": { "fr": "Français", "ar": "العربية", "en": "English", "label": "Language" },
   "nav": {
     "skip": "Skip to content",
     "home": "Doza Coffee, home",
@@ -50,10 +45,7 @@
         "title": "Origin",
         "text": "Beans chosen for their sweetness and their notes of chocolate and hazelnut."
       },
-      {
-        "title": "Roast",
-        "text": "A medium roast: dark enough for body, light enough for aroma."
-      },
+      { "title": "Roast", "text": "A medium roast: dark enough for body, light enough for aroma." },
       {
         "title": "Espresso",
         "text": "Ground to order, pulled in 25 to 30 seconds. Thick, hazelnut-coloured crema."
@@ -89,15 +81,9 @@
       "size": "Size",
       "milk": "Milk",
       "price": "Price",
-      "sizes": {
-        "S": "Small",
-        "M": "Medium",
-        "L": "Large"
-      },
-      "orderHint": "To order, scan the QR code on your table.",
-      "extras": "Extras"
-    },
-    "withExtras": "Extras available"
+      "sizes": { "S": "Small", "M": "Medium", "L": "Large" },
+      "orderHint": "To order, scan the QR code on your table."
+    }
   },
   "builder": {
     "eyebrow": "Build",
@@ -138,10 +124,7 @@
     "title": "Sit. Scan. It's served.",
     "note": "Ordering only works from the QR code on each table.",
     "steps": [
-      {
-        "title": "Take a seat",
-        "text": "Pick a table, inside or on the terrace."
-      },
+      { "title": "Take a seat", "text": "Pick a table, inside or on the terrace." },
       {
         "title": "Scan",
         "text": "The table's QR code opens the menu on your phone. No app to install."
@@ -216,10 +199,6 @@
     "top": "Back to top",
     "easter": "A shower of beans, on the house."
   },
-  "cursor": {
-    "view": "View"
-  },
-  "toast": {
-    "close": "Dismiss notification"
-  }
+  "cursor": { "view": "View" },
+  "toast": { "close": "Dismiss notification" }
 }
