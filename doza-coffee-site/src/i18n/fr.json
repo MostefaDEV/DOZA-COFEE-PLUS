@@ -16,7 +16,7 @@
     "main": "Navigation principale",
     "menu": "La carte",
     "story": "Notre histoire",
-    "builder": "Composer",
+    "founder": "Fondateur",
     "order": "Commander",
     "gallery": "Galerie",
     "visit": "Nous trouver",
@@ -99,39 +99,17 @@
     },
     "withExtras": "Suppléments au choix"
   },
-  "builder": {
-    "eyebrow": "Composer",
-    "title": "Votre boisson, votre dose",
-    "lead": "Choisissez la base, le lait, le sirop et un shot en plus. On vous montre le verre.",
-    "base": "Base",
-    "milk": "Lait",
-    "syrup": "Sirop",
-    "extraShot": "Shot d'espresso en plus",
-    "total": "Total",
-    "yourDrink": "Votre boisson",
-    "cupLabel": "Aperçu : {{desc}}",
-    "bases": {
-      "espresso": "Espresso",
-      "americano": "Americano",
-      "latte": "Latte",
-      "cappuccino": "Cappuccino",
-      "mocha": "Mocha",
-      "matcha": "Matcha"
-    },
-    "milks": {
-      "none": "Sans lait",
-      "whole": "Entier",
-      "lactoseFree": "Sans lactose",
-      "oat": "Avoine",
-      "almond": "Amande"
-    },
-    "syrups": {
-      "none": "Aucun",
-      "vanilla": "Vanille",
-      "caramel": "Caramel",
-      "hazelnut": "Noisette"
-    },
-    "cta": "Commandez-la à votre table : scannez le QR code."
+  "founder": {
+    "eyebrow": "Le fondateur",
+    "name": "Mahdi Boucenna",
+    "role": "Fondateur de Doza Coffee",
+    "body": [
+      "Derrière Doza Coffee, il y a Mahdi Boucenna. Il a fondé le café à Annaba avec une idée simple : un bon café, sans chichis, pour tout le monde.",
+      "Ceux qui l'ont croisé au comptoir le disent tous : Mahdi est connu pour sa modestie. Il accueille chaque client avec le sourire et préfère parler de son équipe plutôt que de lui-même."
+    ],
+    "signoff": "Mahdi Boucenna · Doza Coffee, Annaba",
+    "alt": "Mahdi Boucenna, fondateur de Doza Coffee, souriant dans le café, en t-shirt vert Doza.",
+    "caption": "Mahdi Boucenna, fondateur de Doza Coffee."
   },
   "order": {
     "eyebrow": "Commander à table",
@@ -205,9 +183,7 @@
     "call": "Appeler",
     "directions": "Itinéraire",
     "instagram": "Instagram",
-    "loadMap": "Afficher la carte",
-    "mapTitle": "Carte : Doza Coffee à Annaba",
-    "mapNote": "La carte est chargée depuis Google Maps."
+    "mapTitle": "Carte : Doza Coffee à Annaba"
   },
   "footer": {
     "note": "Site vitrine. Les commandes se font uniquement via le QR code à table.",

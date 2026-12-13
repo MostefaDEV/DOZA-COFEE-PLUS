@@ -1,5 +1,5 @@
 {
-  "_note": "PLACEHOLDERS: address, coordinates, hours, phone and Instagram below are example values. Replace them with the real ones before going live.",
+  "_note": "Phone, WhatsApp, Instagram and the Google Maps link are real (Dec 2026). The street address and hours are still examples: replace them. The Maps link currently opens Annaba (the city), not a pin on the café: for an exact map, share the café's own pin and update mapsUrl, geo and mapQuery.",
   "name": "Doza Coffee",
   "address": {
     "street": "12 Rue Ibn Khaldoun",
@@ -8,7 +8,12 @@
     "postalCode": "23000",
     "country": "DZ"
   },
-  "geo": { "lat": 36.9003, "lng": 7.7553 },
+  "geo": {
+    "lat": 36.897375,
+    "lng": 7.7500122
+  },
+  "mapsUrl": "https://maps.app.goo.gl/6Cp1xXmHkBvKYsrE8",
+  "mapQuery": "36.897375,7.7500122",
   "timezone": "Africa/Algiers",
   "hours": {
     "mon": [["07:00", "23:00"]],
@@ -19,9 +24,11 @@
     "sat": [["08:00", "00:30"]],
     "sun": [["07:00", "23:00"]]
   },
-  "phone": "+213555000000",
-  "whatsapp": "213555000000",
-  "instagram": "doza.coffee",
+  "phone": "+213554914993",
+  "whatsapp": "213554914993",
+  "instagram": "doza_coffee_co",
   "email": "",
-  "founded": "2024"
+  "founded": "2024",
+  "phoneDisplay": "+213 554 91 49 93",
+  "founder": "Mahdi Boucenna"
 }

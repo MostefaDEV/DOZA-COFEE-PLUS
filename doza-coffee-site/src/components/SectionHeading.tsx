@@ -9,6 +9,7 @@ export function SectionHeading({
   title,
   children,
   className = '',
+  titleClassName = '',
   tone = 'default',
 }: {
   id: string;
@@ -16,6 +17,8 @@ export function SectionHeading({
   title: string;
   children?: ReactNode;
   className?: string;
+  /** Extra classes for the h2, e.g. to shrink a long single word. */
+  titleClassName?: string;
   tone?: 'default' | 'sign';
 }) {
   return (
@@ -32,7 +35,7 @@ export function SectionHeading({
         <span aria-hidden="true" className="inline-block size-2.5 rounded-full bg-accent" />
         {eyebrow}
       </motion.p>
-      <h2 id={id} className="t-h1 overflow-hidden pb-[0.06em]">
+      <h2 id={id} className={`t-h1 overflow-hidden pb-[0.06em] ${titleClassName}`}>
         <motion.span variants={lineUp} custom={1} className="block">
           {title}
         </motion.span>

@@ -25,16 +25,16 @@ npm run format     # Prettier
 
 Ces valeurs sont des exemples. Chaque fichier concerné porte une note `_note` qui le rappelle.
 
-| Quoi                                                        | Où                                                 |
-| ----------------------------------------------------------- | -------------------------------------------------- |
-| Adresse, coordonnées GPS, téléphone, WhatsApp, Instagram    | `src/data/shop.json`                               |
-| Horaires                                                    | `src/data/shop.json` → `hours`                     |
-| **Tous les prix**                                           | `src/data/menu.json`, `src/data/drinkBuilder.json` |
-| Avis clients (textes d'exemple, marqués « Exemple »)        | `src/data/reviews.json`                            |
-| Photos des produits (la plupart affichent un visuel neutre) | `public/assets/img/`                               |
-| Adresse finale du site                                      | variable `SITE_URL` sur Render                     |
+| Quoi                                                 | Où                                           |
+| ---------------------------------------------------- | -------------------------------------------- |
+| Adresse (rue)                                        | `src/data/shop.json`                         |
+| Horaires                                             | `src/data/shop.json` → `hours`               |
+| **Tous les prix** (repris de Yassir)                 | `src/data/menu.json`                         |
+| Avis clients (textes d'exemple, marqués « Exemple ») | `src/data/reviews.json`                      |
+| Point exact du café sur Google Maps                  | `src/data/shop.json` → `mapsUrl`, `mapQuery` |
+| Adresse finale du site                               | variable `SITE_URL` sur Render               |
 
-Le compte Instagram `doza.coffee` est une supposition : vérifiez qu'il s'agit bien du vôtre. Pour les photos où l'on reconnaît une personne, assurez-vous d'avoir son accord.
+Téléphone, WhatsApp et Instagram (`doza_coffee_co`) sont les vrais. Pour les photos où l'on reconnaît une personne, assurez-vous d'avoir son accord.
 
 ### Modifier la carte et les prix
 
@@ -69,7 +69,7 @@ La carte actuelle reprend les articles et les prix de la page Doza sur Yassir (r
 - `id` : unique, en minuscules, sans espace. Il sert aussi pour les favoris des visiteurs.
 - Pour ajouter un article, copiez un bloc existant, changez l'`id` et remplissez les trois langues.
 
-Le composeur de boisson (« Composer ») a ses propres prix dans `src/data/drinkBuilder.json` : prix de chaque base, supplément lait, sirop et shot.
+La section « Fondateur » (Mahdi Boucenna) se modifie dans les fichiers de traduction, clé `founder`. Sa photo est `public/assets/img/founder-mahdi.jpg`.
 
 ### Modifier les horaires, l'adresse et les contacts
 
@@ -88,7 +88,9 @@ Fichier `src/data/shop.json`.
 - Un jour fermé : liste vide `[]`.
 - Deux plages dans la journée : `[["07:00", "12:00"], ["15:00", "23:00"]]`.
 - `phone` au format international (`+213…`), `whatsapp` sans le `+`, `instagram` sans `@`.
-- `geo` : latitude et longitude du café, utilisées pour la carte et le bouton « Itinéraire ».
+- `mapsUrl` : le lien Google Maps ouvert par le bouton « Itinéraire ».
+- `mapQuery` : ce que montre la carte Google intégrée (des coordonnées `lat,lng` ou le nom d'un lieu). Le lien actuel pointe sur la ville d'Annaba : remplacez-le par le point exact du café.
+- `geo` : latitude et longitude, utilisées pour les données Google (JSON-LD).
 
 Les horaires et l'adresse alimentent aussi les données Google (JSON-LD) à chaque `npm run build`.
 
@@ -157,16 +159,16 @@ npm run format     # Prettier
 
 These values are examples. Each data file says so in its `_note` field.
 
-| What                                                   | Where                                              |
-| ------------------------------------------------------ | -------------------------------------------------- |
-| Address, GPS coordinates, phone, WhatsApp, Instagram   | `src/data/shop.json`                               |
-| Opening hours                                          | `src/data/shop.json` → `hours`                     |
-| **All prices**                                         | `src/data/menu.json`, `src/data/drinkBuilder.json` |
-| Customer reviews (sample texts, tagged "Example")      | `src/data/reviews.json`                            |
-| Product photos (most items show a neutral placeholder) | `public/assets/img/`                               |
-| Final site address                                     | `SITE_URL` variable on Render                      |
+| What                                              | Where                                        |
+| ------------------------------------------------- | -------------------------------------------- |
+| Street address                                    | `src/data/shop.json`                         |
+| Opening hours                                     | `src/data/shop.json` → `hours`               |
+| **All prices** (taken from Yassir)                | `src/data/menu.json`                         |
+| Customer reviews (sample texts, tagged "Example") | `src/data/reviews.json`                      |
+| The café's exact pin on Google Maps               | `src/data/shop.json` → `mapsUrl`, `mapQuery` |
+| Final site address                                | `SITE_URL` variable on Render                |
 
-The Instagram handle `doza.coffee` is a guess: check that it is yours. For photos where a person can be recognised, make sure you have their consent.
+Phone, WhatsApp and Instagram (`doza_coffee_co`) are the real ones. For photos where a person can be recognised, make sure you have their consent.
 
 ### Editing the menu and prices
 
@@ -187,7 +189,7 @@ The current menu uses the items and prices from Doza's Yassir page (taken on 13 
 - `id`: unique, lowercase, no spaces. Visitors' favourites are saved under it.
 - To add an item, copy an existing block, change the `id` and fill in all three languages.
 
-The drink builder ("Build your drink") has its own prices in `src/data/drinkBuilder.json`: the price of each base and the milk, syrup and extra-shot charges.
+The "Founder" section (Mahdi Boucenna) is edited in the translation files, under the `founder` key. His photo is `public/assets/img/founder-mahdi.jpg`.
 
 ### Editing hours, address and contacts
 
@@ -198,7 +200,9 @@ In `src/data/shop.json`:
 - A closed day is an empty list `[]`.
 - Two ranges in one day: `[["07:00", "12:00"], ["15:00", "23:00"]]`.
 - `phone` in international format (`+213…`), `whatsapp` without the `+`, `instagram` without `@`.
-- `geo`: the café's latitude and longitude, used by the map and the Directions button.
+- `mapsUrl`: the Google Maps link opened by the Directions button.
+- `mapQuery`: what the embedded Google map shows (`lat,lng` coordinates or a place name). The current link points to the city of Annaba: replace it with the café's exact pin.
+- `geo`: latitude and longitude, used in the Google structured data (JSON-LD).
 
 Hours and address also feed the Google structured data (JSON-LD) on every `npm run build`.
 

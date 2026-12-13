@@ -17,9 +17,7 @@ const BeanToCup = lazy(() =>
   import('./sections/BeanToCup').then((m) => ({ default: m.BeanToCup })),
 );
 const MenuSection = lazy(() => import('./sections/Menu').then((m) => ({ default: m.MenuSection })));
-const BuildYourDrink = lazy(() =>
-  import('./sections/BuildYourDrink').then((m) => ({ default: m.BuildYourDrink })),
-);
+const Founder = lazy(() => import('./sections/Founder').then((m) => ({ default: m.Founder })));
 const OrderAtTable = lazy(() =>
   import('./sections/OrderAtTable').then((m) => ({ default: m.OrderAtTable })),
 );
@@ -59,7 +57,7 @@ export function App() {
             <MenuSection />
           </Suspense>
           <Suspense fallback={null}>
-            <BuildYourDrink />
+            <Founder />
           </Suspense>
           <Suspense fallback={null}>
             <OrderAtTable />

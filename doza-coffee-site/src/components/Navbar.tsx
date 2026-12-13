@@ -14,7 +14,7 @@ import { links } from '../lib/data';
 export const NAV = [
   { id: 'menu', key: 'nav.menu' },
   { id: 'story', key: 'nav.story' },
-  { id: 'builder', key: 'nav.builder' },
+  { id: 'founder', key: 'nav.founder' },
   { id: 'order', key: 'nav.order' },
   { id: 'gallery', key: 'nav.gallery' },
   { id: 'visit', key: 'nav.visit' },

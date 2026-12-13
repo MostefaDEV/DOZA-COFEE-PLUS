@@ -48,6 +48,8 @@ function jsonLd(lang, t) {
     logo: `${SITE}/icons/icon-512.png`,
     telephone: shop.phone,
     foundingDate: shop.founded,
+    founder: { '@type': 'Person', name: shop.founder },
+    hasMap: shop.mapsUrl,
     address: {
       '@type': 'PostalAddress',
       streetAddress: shop.address.street,

@@ -16,7 +16,7 @@
     "main": "Main navigation",
     "menu": "Menu",
     "story": "Our story",
-    "builder": "Build",
+    "founder": "Founder",
     "order": "Order",
     "gallery": "Gallery",
     "visit": "Find us",
@@ -99,39 +99,17 @@
     },
     "withExtras": "Extras available"
   },
-  "builder": {
-    "eyebrow": "Build",
-    "title": "Your drink, your dose",
-    "lead": "Pick a base, milk, syrup and an extra shot. We'll show you the glass.",
-    "base": "Base",
-    "milk": "Milk",
-    "syrup": "Syrup",
-    "extraShot": "Extra espresso shot",
-    "total": "Total",
-    "yourDrink": "Your drink",
-    "cupLabel": "Preview: {{desc}}",
-    "bases": {
-      "espresso": "Espresso",
-      "americano": "Americano",
-      "latte": "Latte",
-      "cappuccino": "Cappuccino",
-      "mocha": "Mocha",
-      "matcha": "Matcha"
-    },
-    "milks": {
-      "none": "No milk",
-      "whole": "Whole",
-      "lactoseFree": "Lactose-free",
-      "oat": "Oat",
-      "almond": "Almond"
-    },
-    "syrups": {
-      "none": "None",
-      "vanilla": "Vanilla",
-      "caramel": "Caramel",
-      "hazelnut": "Hazelnut"
-    },
-    "cta": "Order this at your table: scan the QR code."
+  "founder": {
+    "eyebrow": "The founder",
+    "name": "Mahdi Boucenna",
+    "role": "Founder of Doza Coffee",
+    "body": [
+      "Behind Doza Coffee is Mahdi Boucenna. He founded the café in Annaba with a simple idea: good coffee, no fuss, for everyone.",
+      "Anyone who has met him at the counter says the same thing: Mahdi is known for his modesty. He greets every guest with a smile and would rather talk about his team than about himself."
+    ],
+    "signoff": "Mahdi Boucenna · Doza Coffee, Annaba",
+    "alt": "Mahdi Boucenna, founder of Doza Coffee, smiling in the café in a green Doza T-shirt.",
+    "caption": "Mahdi Boucenna, founder of Doza Coffee."
   },
   "order": {
     "eyebrow": "Order at your table",
@@ -205,9 +183,7 @@
     "call": "Call",
     "directions": "Directions",
     "instagram": "Instagram",
-    "loadMap": "Show the map",
-    "mapTitle": "Map: Doza Coffee in Annaba",
-    "mapNote": "The map is loaded from Google Maps."
+    "mapTitle": "Map: Doza Coffee in Annaba"
   },
   "footer": {
     "note": "Showcase site. Orders are placed only with the QR code at your table.",

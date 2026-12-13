@@ -1,59 +1,17 @@
-import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { MapPin, Navigation, Phone } from 'lucide-react';
 import { SectionHeading } from '../components/SectionHeading';
-import { DozaMark, InstagramIcon, WhatsAppIcon } from '../components/DozaMark';
+import { InstagramIcon, WhatsAppIcon } from '../components/DozaMark';
 import { useOpenNow } from '../hooks/useOpenNow';
 import { useApp } from '../hooks/useApp';
 import { DAYS, hours } from '../lib/hours';
 import { links, shop } from '../lib/data';
 
-function Marker() {
-  return (
-    <span className="relative grid size-16 place-items-center" aria-hidden="true">
-      <span className="absolute inset-0 rounded-full bg-black/25 motion-safe:animate-[ping_2.4s_cubic-bezier(0,0,.2,1)_infinite]" />
-      <span className="relative grid size-16 place-items-center rounded-full bg-black text-[#fbfaf8] shadow-[0_0_0_4px_#fbfaf8]">
-        <DozaMark className="size-8" />
-      </span>
-    </span>
-  );
-}
-
-/** Stylised grayscale map used until the visitor asks for the real one (keeps Google off the critical path). */
-function MapFacade() {
-  return (
-    <svg
-      viewBox="0 0 400 400"
-      preserveAspectRatio="xMidYMid slice"
-      className="absolute inset-0 h-full w-full"
-      aria-hidden="true"
-    >
-      <rect width="400" height="400" fill="var(--surface-2)" />
-      <path d="M0 0h400v96c-60 22-120 10-170 36S120 150 60 140 0 128 0 128z" fill="var(--rule)" />
-      <g fill="none" stroke="var(--surface)" strokeLinecap="round">
-        <path d="M-10 250L410 170" strokeWidth="16" />
-        <path d="M140 140L230 420" strokeWidth="12" />
-        <path d="M-10 330C90 300 180 320 410 290" strokeWidth="8" />
-        <path d="M300 120L260 420" strokeWidth="8" />
-        <path d="M30 150L90 420" strokeWidth="6" />
-        <path d="M-10 200L190 210 410 240" strokeWidth="5" />
-        <path d="M200 140L350 410" strokeWidth="5" />
-      </g>
-      <g fill="none" stroke="var(--rule)" strokeWidth="1.5">
-        <path d="M-10 250L410 170" />
-        <path d="M140 140L230 420" />
-      </g>
-    </svg>
-  );
-}
-
 export function Visit() {
   const { t } = useTranslation();
   const { lang } = useApp();
   const { state, today } = useOpenNow();
-  const [mapLoaded, setMapLoaded] = useState(false);
-  const [markerOff, setMarkerOff] = useState(false);
   const a = shop.address;
 
   const badge =
@@ -116,6 +74,12 @@ export function Visit() {
                   {a.district}, {a.postalCode} {a.city}
                 </span>
               </p>
+              <p className="t-body-lg mt-3 flex gap-3">
+                <Phone className="mt-1 size-5 shrink-0 text-accent-ink" aria-hidden="true" />
+                <a href={links.call} className="num underline-offset-4 hover:underline">
+                  {shop.phoneDisplay}
+                </a>
+              </p>
             </address>
 
             <div>
@@ -172,41 +136,15 @@ export function Visit() {
         </div>
 
         <div className="lg:col-span-6 lg:col-start-7">
-          <div
-            className="relative aspect-[4/5] overflow-hidden bg-surface-2 sm:aspect-square"
-            onPointerEnter={() => setMarkerOff(true)}
-          >
-            {mapLoaded ? (
-              <iframe
-                title={t('visit.mapTitle')}
-                src={links.mapEmbed(lang)}
-                className="absolute inset-0 h-full w-full border-0 [filter:grayscale(1)_contrast(1.05)]"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            ) : (
-              <MapFacade />
-            )}
-            <div
-              className={`pointer-events-none absolute inset-0 grid place-items-center transition-opacity duration-300 ${mapLoaded && markerOff ? 'opacity-0' : 'opacity-100'}`}
-            >
-              <div className="-translate-y-6">
-                <Marker />
-              </div>
-            </div>
-            {!mapLoaded && (
-              <div className="absolute inset-x-0 bottom-0 flex flex-col items-center gap-2 p-6">
-                <button
-                  type="button"
-                  onClick={() => setMapLoaded(true)}
-                  className="inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 text-[0.8125rem] font-bold uppercase tracking-[0.08em] text-surface [font-stretch:112%]"
-                >
-                  <MapPin className="size-4" aria-hidden="true" />
-                  {t('visit.loadMap')}
-                </button>
-                <p className="t-small text-ink-soft">{t('visit.mapNote')}</p>
-              </div>
-            )}
+          <div className="relative aspect-[4/5] overflow-hidden bg-surface-2 sm:aspect-square">
+            <iframe
+              title={t('visit.mapTitle')}
+              src={links.mapEmbed(lang)}
+              className="absolute inset-0 h-full w-full border-0 grayscale-[0.85] transition-[filter] duration-500 hover:grayscale-0 focus:grayscale-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
           </div>
         </div>
       </div>
