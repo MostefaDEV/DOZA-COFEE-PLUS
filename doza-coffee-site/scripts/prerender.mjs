@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const DIST = join(ROOT, 'dist');
-const SITE = (process.env.SITE_URL || 'https://doza-coffee.onrender.com').replace(/\/$/, '');
+const SITE = (process.env.SITE_URL || 'https://doza-cofee-plus.onrender.com').replace(/\/$/, '');
 const LANGS = ['fr', 'ar', 'en'];
 const pathOf = (l) => (l === 'fr' ? '/' : `/${l}/`);
 
@@ -176,7 +176,7 @@ const llms = [
       .filter((i) => i.category === c.id)
       .map(
         (i) =>
-          `- ${i.name.en}: ${fmtDA(i.price)}${i.options.sizes ? ' (size S; M and L cost more)' : ''}. ${i.desc.en}${i.available ? '' : ' Currently unavailable.'}`,
+          `- ${i.name.en}: ${fmtDA(i.price)}${i.options?.sizes ? ' (size S; M and L cost more)' : ''}${i.options?.extras ? ` (extras: ${menu.optionSets.extras.map((x) => `${x.name.en} +${fmtDA(x.delta)}`).join(', ')})` : ''}.${i.desc ? ` ${i.desc.en}` : ''}${i.available ? '' : ' Currently unavailable.'}`,
       ),
     '',
   ]),

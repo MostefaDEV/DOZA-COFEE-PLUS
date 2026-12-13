@@ -93,14 +93,17 @@ export function MenuDetail({
   const ref = useDialog(onClose);
   const [size, setSize] = useState<'S' | 'M' | 'L'>('S');
   const [milk, setMilk] = useState(menu.optionSets.milks[0]?.id ?? 'whole');
+  const [extras, setExtras] = useState<string[]>([]);
+  const opts = item.options ?? {};
 
-  const sizeDelta = item.options.sizes
-    ? (menu.optionSets.sizes.find((s) => s.id === size)?.delta ?? 0)
+  const sizeDelta = opts.sizes ? (menu.optionSets.sizes.find((s) => s.id === size)?.delta ?? 0) : 0;
+  const milkDelta = opts.milks ? (menu.optionSets.milks.find((m) => m.id === milk)?.delta ?? 0) : 0;
+  const extrasDelta = opts.extras
+    ? menu.optionSets.extras.filter((x) => extras.includes(x.id)).reduce((s, x) => s + x.delta, 0)
     : 0;
-  const milkDelta = item.options.milks
-    ? (menu.optionSets.milks.find((m) => m.id === milk)?.delta ?? 0)
-    : 0;
-  const total = item.price + sizeDelta + milkDelta;
+  const total = item.price + sizeDelta + milkDelta + extrasDelta;
+  const toggleExtra = (id: string) =>
+    setExtras((cur) => (cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]));
   const name = pick(item.name, lang);
 
   return (
@@ -165,14 +168,14 @@ export function MenuDetail({
               className="-me-2 bg-surface-2"
             />
           </div>
-          <p className="t-body-lg text-ink-soft">{pick(item.desc, lang)}</p>
+          {item.desc && <p className="t-body-lg text-ink-soft">{pick(item.desc, lang)}</p>}
           {!item.available && (
             <p className="t-eyebrow self-start rounded-full bg-ink px-3 py-1.5 text-surface">
               {t('menu.unavailable')}
             </p>
           )}
 
-          {item.options.sizes && (
+          {opts.sizes && (
             <fieldset className="flex flex-col gap-3">
               <legend className="t-eyebrow mb-3 text-ink-soft">{t('menu.detail.size')}</legend>
               <div className="grid grid-cols-3 gap-2">
@@ -205,7 +208,7 @@ export function MenuDetail({
             </fieldset>
           )}
 
-          {item.options.milks && (
+          {opts.milks && (
             <fieldset>
               <legend className="t-eyebrow mb-3 text-ink-soft">{t('menu.detail.milk')}</legend>
               <div className="flex flex-wrap gap-2">
@@ -230,6 +233,40 @@ export function MenuDetail({
                     )}
                   </label>
                 ))}
+              </div>
+            </fieldset>
+          )}
+
+          {opts.extras && (
+            <fieldset>
+              <legend className="t-eyebrow mb-3 text-ink-soft">{t('menu.detail.extras')}</legend>
+              <div className="flex flex-wrap gap-2">
+                {menu.optionSets.extras.map((x) => {
+                  const on = extras.includes(x.id);
+                  return (
+                    <label
+                      key={x.id}
+                      className={`flex cursor-pointer items-center gap-2 rounded-full px-4 py-2.5 transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent ${on ? 'bg-ink text-surface' : 'bg-surface-2 hover:bg-rule'}`}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={on}
+                        onChange={() => toggleExtra(x.id)}
+                        className="sr-only"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className={`grid size-4 place-items-center rounded-full text-[0.625rem] leading-none ${on ? 'bg-accent text-black' : 'shadow-[inset_0_0_0_1.5px_currentColor]'}`}
+                      >
+                        {on ? '✓' : ''}
+                      </span>
+                      <span className="t-small font-semibold">{pick(x.name, lang)}</span>
+                      <span className="latin num text-[0.75rem] opacity-70">
+                        +{formatPrice(x.delta)}
+                      </span>
+                    </label>
+                  );
+                })}
               </div>
             </fieldset>
           )}

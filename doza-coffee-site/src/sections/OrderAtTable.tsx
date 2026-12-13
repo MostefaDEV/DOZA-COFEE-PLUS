@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
+import { SmartImage } from '../components/SmartImage';
 import { Armchair, Check, Coffee, Info, ScanQrCode, ShoppingBag } from 'lucide-react';
 import { SectionHeading } from '../components/SectionHeading';
 import { DozaMark } from '../components/DozaMark';
@@ -37,7 +38,9 @@ function QrGlyph() {
 function PhoneScreen({ phase }: { phase: number }) {
   const { t } = useTranslation();
   const { lang } = useApp();
-  const items = menu.items.filter((i) => ['latte', 'cappuccino', 'pancakes'].includes(i.id));
+  const items = menu.items.filter((i) =>
+    ['latte', 'ice-coffee-caramel', 'tiramisu'].includes(i.id),
+  );
   const fade = {
     initial: { opacity: 0, y: 16 },
     animate: { opacity: 1, y: 0 },
@@ -93,7 +96,15 @@ function PhoneScreen({ phase }: { phase: number }) {
           <ul className="flex flex-1 flex-col divide-y divide-[#e7e1d7] px-4 text-[#141210]">
             {items.map((it, i) => (
               <li key={it.id} className="flex items-center gap-3 py-3">
-                <span className="size-9 shrink-0 rounded-full bg-[#ebe7df]" />
+                <span className="size-9 shrink-0 overflow-hidden rounded-full bg-[#ebe7df]">
+                  <SmartImage
+                    image={it.image}
+                    alt=""
+                    ratio={1}
+                    sizes="40px"
+                    className="h-full w-full"
+                  />
+                </span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-[0.75rem] font-bold uppercase [font-stretch:112%]">
                     {pick(it.name, lang)}

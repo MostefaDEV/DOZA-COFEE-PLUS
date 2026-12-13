@@ -20,7 +20,7 @@ export function MenuSection() {
   const { lang } = useApp();
   const toast = useToast();
   const { favs, isFav, toggle } = useFavorites();
-  const [filter, setFilter] = useState<Filter>('all');
+  const [filter, setFilter] = useState<Filter>(menu.groups[0]?.id ?? 'all');
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
   const [openId, setOpenId] = useState<string | null>(null);
@@ -30,12 +30,19 @@ export function MenuSection() {
     const q = normalize(deferredQuery);
     return menu.items.filter((it) => {
       if (filter === 'favs' && !favs.includes(it.id)) return false;
-      if (filter !== 'all' && filter !== 'favs' && it.category !== filter) return false;
+      if (filter !== 'all' && filter !== 'favs') {
+        const group = menu.groups.find((g) => g.id === filter);
+        if (!group?.categories.includes(it.category)) return false;
+      }
       if (!q) return true;
-      const hay = normalize([it.name.fr, it.name.ar, it.name.en, pick(it.desc, lang)].join(' '));
+      const desc = it.desc ? [it.desc.fr, it.desc.ar, it.desc.en] : [];
+      const cat = menu.categories.find((c) => c.id === it.category)?.name;
+      const hay = normalize(
+        [it.name.fr, it.name.ar, it.name.en, ...desc, cat?.fr, cat?.ar, cat?.en].join(' '),
+      );
       return hay.includes(q);
     });
-  }, [deferredQuery, filter, favs, lang]);
+  }, [deferredQuery, filter, favs]);
 
   const groups = useMemo(
     () =>
@@ -53,7 +60,7 @@ export function MenuSection() {
 
   const tabs: { id: Filter; label: string }[] = [
     { id: 'all', label: t('menu.all') },
-    ...menu.categories.map((c) => ({ id: c.id, label: pick(c.name, lang) })),
+    ...menu.groups.map((g) => ({ id: g.id, label: pick(g.name, lang) })),
     { id: 'favs', label: t('menu.favourites') },
   ];
   const openItem = menu.items.find((i) => i.id === openId) ?? null;
@@ -81,7 +88,11 @@ export function MenuSection() {
                 id="menu-search"
                 type="search"
                 value={query}
-                onChange={(e) => setQuery(e.target.value)}
+                onChange={(e) => {
+                  setQuery(e.target.value);
+                  // Searching looks through the whole menu (favourites stay filtered).
+                  if (filter !== 'all' && filter !== 'favs') setFilter('all');
+                }}
                 placeholder={t('menu.searchPlaceholder')}
                 autoComplete="off"
                 className="h-14 w-full rounded-full bg-surface-2 ps-13 pe-12 text-base text-ink placeholder:text-ink-soft focus:shadow-[inset_0_0_0_1.5px_var(--ink)] focus:outline-none"
@@ -218,7 +229,7 @@ export function MenuSection() {
                                 <span className="dot-leader hidden sm:block" aria-hidden="true" />
                                 {/* The label follows the page direction; only "200 DA" is an LTR isolate. */}
                                 <span className="ms-auto shrink-0 sm:ms-0">
-                                  {item.options.sizes && (
+                                  {item.options?.sizes && (
                                     <span className="me-1 text-[0.75rem] font-medium text-ink-soft">
                                       {t('menu.from')}
                                     </span>
@@ -228,14 +239,18 @@ export function MenuSection() {
                                   </span>
                                 </span>
                               </span>
-                              <span className="t-small line-clamp-2 font-normal text-ink-soft">
-                                {!item.available && (
-                                  <span className="me-2 rounded-full bg-ink px-2 py-0.5 text-[0.6875rem] font-bold text-surface uppercase">
-                                    {t('menu.unavailable')}
-                                  </span>
-                                )}
-                                {pick(item.desc, lang)}
-                              </span>
+                              {(item.desc || !item.available || item.options?.extras) && (
+                                <span className="t-small line-clamp-2 font-normal text-ink-soft">
+                                  {!item.available && (
+                                    <span className="me-2 rounded-full bg-ink px-2 py-0.5 text-[0.6875rem] font-bold text-surface uppercase">
+                                      {t('menu.unavailable')}
+                                    </span>
+                                  )}
+                                  {item.desc
+                                    ? pick(item.desc, lang)
+                                    : item.options?.extras && t('menu.withExtras')}
+                                </span>
+                              )}
                               {/* The visible text is the button's name (WCAG 2.5.3); this ends it. */}
                               <span className="sr-only">{t('menu.details')}</span>
                             </span>

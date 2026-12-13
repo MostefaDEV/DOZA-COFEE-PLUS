@@ -4,7 +4,12 @@
     "description": "Doza Coffee, le coffee shop d'Annaba : espresso, lattes, boissons fraîches et pancakes. Commandez depuis votre table avec le QR code. Horaires, adresse et carte.",
     "ogLocale": "fr_FR"
   },
-  "lang": { "fr": "Français", "ar": "العربية", "en": "English", "label": "Langue" },
+  "lang": {
+    "fr": "Français",
+    "ar": "العربية",
+    "en": "English",
+    "label": "Langue"
+  },
   "nav": {
     "skip": "Aller au contenu",
     "home": "Doza Coffee, accueil",
@@ -84,9 +89,15 @@
       "size": "Taille",
       "milk": "Lait",
       "price": "Prix",
-      "sizes": { "S": "Petit", "M": "Moyen", "L": "Grand" },
-      "orderHint": "Pour commander, scannez le QR code sur votre table."
-    }
+      "sizes": {
+        "S": "Petit",
+        "M": "Moyen",
+        "L": "Grand"
+      },
+      "orderHint": "Pour commander, scannez le QR code sur votre table.",
+      "extras": "Suppléments"
+    },
+    "withExtras": "Suppléments au choix"
   },
   "builder": {
     "eyebrow": "Composer",
@@ -127,12 +138,18 @@
     "title": "Asseyez-vous. Scannez. C'est servi.",
     "note": "La commande se fait uniquement depuis le QR code posé sur chaque table.",
     "steps": [
-      { "title": "Installez-vous", "text": "Choisissez une table, en salle ou en terrasse." },
+      {
+        "title": "Installez-vous",
+        "text": "Choisissez une table, en salle ou en terrasse."
+      },
       {
         "title": "Scannez",
         "text": "Le QR code de la table ouvre la carte sur votre téléphone. Pas d'application à installer."
       },
-      { "title": "C'est servi", "text": "Votre commande part en cuisine et arrive à votre table." }
+      {
+        "title": "C'est servi",
+        "text": "Votre commande part en cuisine et arrive à votre table."
+      }
     ],
     "phoneLabel": "Démonstration animée de la commande par QR code",
     "demo": {
@@ -199,6 +216,10 @@
     "top": "Haut de page",
     "easter": "Une pluie de grains, offerte par la maison."
   },
-  "cursor": { "view": "Voir" },
-  "toast": { "close": "Fermer la notification" }
+  "cursor": {
+    "view": "Voir"
+  },
+  "toast": {
+    "close": "Fermer la notification"
+  }
 }
