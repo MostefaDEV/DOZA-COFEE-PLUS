@@ -1,0 +1,337 @@
+{
+  "_note": "PLACEHOLDER PRICES: every price below is an example until the owner confirms the real menu. Prices are in Algerian dinars (DA). See README > Editing the menu.",
+  "currency": "DA",
+  "categories": [
+    { "id": "coffee", "name": { "fr": "Cafés", "ar": "القهوة", "en": "Coffee" } },
+    {
+      "id": "tea",
+      "name": { "fr": "Thés & autres", "ar": "شاي ومشروبات أخرى", "en": "Tea & other" }
+    },
+    {
+      "id": "cold",
+      "name": { "fr": "Boissons fraîches", "ar": "مشروبات باردة", "en": "Cold drinks" }
+    },
+    { "id": "bites", "name": { "fr": "Bouchées", "ar": "لقيمات وحلويات", "en": "Bites" } }
+  ],
+  "optionSets": {
+    "sizes": [
+      { "id": "S", "delta": 0 },
+      { "id": "M", "delta": 50 },
+      { "id": "L", "delta": 100 }
+    ],
+    "milks": [
+      {
+        "id": "whole",
+        "delta": 0,
+        "name": { "fr": "Lait entier", "ar": "حليب كامل الدسم", "en": "Whole milk" }
+      },
+      {
+        "id": "lactoseFree",
+        "delta": 50,
+        "name": { "fr": "Sans lactose", "ar": "خالٍ من اللاكتوز", "en": "Lactose-free" }
+      },
+      { "id": "oat", "delta": 80, "name": { "fr": "Avoine", "ar": "حليب الشوفان", "en": "Oat" } },
+      {
+        "id": "almond",
+        "delta": 80,
+        "name": { "fr": "Amande", "ar": "حليب اللوز", "en": "Almond" }
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "espresso",
+      "category": "coffee",
+      "name": { "fr": "Espresso", "ar": "إسبريسو", "en": "Espresso" },
+      "desc": {
+        "fr": "Court, intense, une crème noisette. La dose de base.",
+        "ar": "قصير ومركّز بطبقة كريمة بلون البندق. الجرعة الأساسية.",
+        "en": "Short, intense, hazelnut crema. The base dose."
+      },
+      "price": 150,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/espresso",
+      "available": true
+    },
+    {
+      "id": "doppio",
+      "category": "coffee",
+      "name": { "fr": "Doppio", "ar": "دوبيو", "en": "Doppio" },
+      "desc": {
+        "fr": "Double espresso pour les longues journées.",
+        "ar": "إسبريسو مزدوج للأيام الطويلة.",
+        "en": "A double espresso for long days."
+      },
+      "price": 220,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/doppio",
+      "available": true
+    },
+    {
+      "id": "americano",
+      "category": "coffee",
+      "name": { "fr": "Americano", "ar": "أمريكانو", "en": "Americano" },
+      "desc": {
+        "fr": "Espresso allongé à l'eau chaude, doux et long.",
+        "ar": "إسبريسو ممدود بالماء الساخن، خفيف وطويل.",
+        "en": "Espresso lengthened with hot water, smooth and long."
+      },
+      "price": 200,
+      "options": { "sizes": true, "milks": false },
+      "image": "img/americano",
+      "available": true
+    },
+    {
+      "id": "cappuccino",
+      "category": "coffee",
+      "name": { "fr": "Cappuccino", "ar": "كابتشينو", "en": "Cappuccino" },
+      "desc": {
+        "fr": "Espresso, lait chaud et une mousse épaisse, cacao en option.",
+        "ar": "إسبريسو وحليب ساخن ورغوة كثيفة، مع الكاكاو حسب الرغبة.",
+        "en": "Espresso, steamed milk and thick foam, cocoa on request."
+      },
+      "price": 280,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/cappuccino",
+      "available": true
+    },
+    {
+      "id": "latte",
+      "category": "coffee",
+      "name": { "fr": "Latte", "ar": "لاتيه", "en": "Latte" },
+      "desc": {
+        "fr": "Beaucoup de lait, un espresso, une fine couche de mousse.",
+        "ar": "حليب وفير مع إسبريسو وطبقة رقيقة من الرغوة.",
+        "en": "Plenty of milk, one espresso, a thin layer of foam."
+      },
+      "price": 300,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/latte",
+      "available": true
+    },
+    {
+      "id": "spanish-latte",
+      "category": "coffee",
+      "name": { "fr": "Spanish latte", "ar": "لاتيه إسباني", "en": "Spanish latte" },
+      "desc": {
+        "fr": "Latte adouci au lait concentré sucré.",
+        "ar": "لاتيه محلّى بالحليب المكثّف.",
+        "en": "Latte sweetened with condensed milk."
+      },
+      "price": 350,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/spanish-latte",
+      "available": true
+    },
+    {
+      "id": "mocha",
+      "category": "coffee",
+      "name": { "fr": "Mocha", "ar": "موكا", "en": "Mocha" },
+      "desc": {
+        "fr": "Espresso, chocolat noir fondu et lait chaud.",
+        "ar": "إسبريسو مع شوكولاتة داكنة ذائبة وحليب ساخن.",
+        "en": "Espresso, melted dark chocolate and steamed milk."
+      },
+      "price": 350,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/mocha",
+      "available": true
+    },
+    {
+      "id": "caramel-macchiato",
+      "category": "coffee",
+      "name": { "fr": "Caramel macchiato", "ar": "كراميل ماكياتو", "en": "Caramel macchiato" },
+      "desc": {
+        "fr": "Lait vanillé, espresso versé dessus, filet de caramel.",
+        "ar": "حليب بالفانيليا يُسكب فوقه الإسبريسو مع خيط من الكراميل.",
+        "en": "Vanilla milk, espresso poured on top, caramel drizzle."
+      },
+      "price": 380,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/caramel-macchiato",
+      "available": true
+    },
+    {
+      "id": "mint-tea",
+      "category": "tea",
+      "name": { "fr": "Thé à la menthe", "ar": "شاي بالنعناع", "en": "Mint tea" },
+      "desc": {
+        "fr": "Thé vert et menthe fraîche, servi comme à la maison.",
+        "ar": "شاي أخضر بالنعناع الطازج، كما في البيت.",
+        "en": "Green tea and fresh mint, served like at home."
+      },
+      "price": 150,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/mint-tea",
+      "available": true
+    },
+    {
+      "id": "matcha-latte",
+      "category": "tea",
+      "name": { "fr": "Matcha latte", "ar": "ماتشا لاتيه", "en": "Matcha latte" },
+      "desc": {
+        "fr": "Matcha fouetté et lait chaud, doux et végétal.",
+        "ar": "ماتشا مخفوقة مع حليب ساخن، ناعمة بنكهة عشبية.",
+        "en": "Whisked matcha and steamed milk, soft and grassy."
+      },
+      "price": 450,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/matcha-latte",
+      "available": true
+    },
+    {
+      "id": "hot-chocolate",
+      "category": "tea",
+      "name": { "fr": "Chocolat chaud", "ar": "شوكولاتة ساخنة", "en": "Hot chocolate" },
+      "desc": {
+        "fr": "Chocolat fondu, lait mousseux. Pour les soirées fraîches.",
+        "ar": "شوكولاتة ذائبة وحليب برغوة. للأمسيات الباردة.",
+        "en": "Melted chocolate, frothy milk. For cool evenings."
+      },
+      "price": 300,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/hot-chocolate",
+      "available": true
+    },
+    {
+      "id": "chai-latte",
+      "category": "tea",
+      "name": { "fr": "Chai latte", "ar": "تشاي لاتيه", "en": "Chai latte" },
+      "desc": {
+        "fr": "Thé noir aux épices, cannelle et cardamome.",
+        "ar": "شاي أسود بالتوابل والقرفة والهيل.",
+        "en": "Spiced black tea, cinnamon and cardamom."
+      },
+      "price": 380,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/chai-latte",
+      "available": true
+    },
+    {
+      "id": "iced-latte",
+      "category": "cold",
+      "name": { "fr": "Iced latte", "ar": "آيس لاتيه", "en": "Iced latte" },
+      "desc": {
+        "fr": "Espresso sur glace et lait froid.",
+        "ar": "إسبريسو على الثلج مع حليب بارد.",
+        "en": "Espresso over ice and cold milk."
+      },
+      "price": 380,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/iced-latte",
+      "available": true
+    },
+    {
+      "id": "green-cooler",
+      "category": "cold",
+      "name": { "fr": "Green cooler", "ar": "المنعش الأخضر", "en": "Green cooler" },
+      "desc": {
+        "fr": "Concombre, citron vert et menthe sur glace pilée.",
+        "ar": "خيار وليمون أخضر ونعناع على الثلج المجروش.",
+        "en": "Cucumber, lime and mint over crushed ice."
+      },
+      "price": 400,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/green-cooler",
+      "available": true
+    },
+    {
+      "id": "caramel-frappe",
+      "category": "cold",
+      "name": { "fr": "Frappé caramel", "ar": "فرابيه كراميل", "en": "Caramel frappé" },
+      "desc": {
+        "fr": "Café glacé mixé, caramel et chantilly.",
+        "ar": "قهوة مثلّجة مخفوقة مع الكراميل والكريمة.",
+        "en": "Blended iced coffee, caramel and whipped cream."
+      },
+      "price": 450,
+      "options": { "sizes": true, "milks": true },
+      "image": "img/caramel-frappe",
+      "available": true
+    },
+    {
+      "id": "lemonade",
+      "category": "cold",
+      "name": { "fr": "Citronnade maison", "ar": "ليموناضة منزلية", "en": "House lemonade" },
+      "desc": {
+        "fr": "Citrons pressés, un peu de sucre, beaucoup de glace.",
+        "ar": "ليمون معصور وقليل من السكر وكثير من الثلج.",
+        "en": "Pressed lemons, a little sugar, lots of ice."
+      },
+      "price": 250,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/lemonade",
+      "available": true
+    },
+    {
+      "id": "pancakes",
+      "category": "bites",
+      "name": { "fr": "Pancakes Doza", "ar": "بان كيك دوزا", "en": "Doza pancakes" },
+      "desc": {
+        "fr": "Pile généreuse, chocolat, noix, banane et pistache.",
+        "ar": "طبقات سخية بالشوكولاتة والجوز والموز والفستق.",
+        "en": "A generous stack, chocolate, walnuts, banana and pistachio."
+      },
+      "price": 750,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/pancakes",
+      "available": true
+    },
+    {
+      "id": "croissant",
+      "category": "bites",
+      "name": { "fr": "Croissant au beurre", "ar": "كرواسون بالزبدة", "en": "Butter croissant" },
+      "desc": {
+        "fr": "Feuilleté du matin, à tremper ou pas.",
+        "ar": "مورق الصباح، يُغمس أو لا.",
+        "en": "Morning layers, for dunking or not."
+      },
+      "price": 120,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/croissant",
+      "available": true
+    },
+    {
+      "id": "pain-au-chocolat",
+      "category": "bites",
+      "name": { "fr": "Pain au chocolat", "ar": "بان أو شوكولا", "en": "Pain au chocolat" },
+      "desc": {
+        "fr": "Deux barres de chocolat noir dans une pâte feuilletée.",
+        "ar": "قطعتان من الشوكولاتة الداكنة في عجينة مورقة.",
+        "en": "Two bars of dark chocolate in flaky pastry."
+      },
+      "price": 140,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/pain-au-chocolat",
+      "available": true
+    },
+    {
+      "id": "cookie",
+      "category": "bites",
+      "name": { "fr": "Cookie pépites", "ar": "كوكيز بالشوكولاتة", "en": "Chocolate chip cookie" },
+      "desc": {
+        "fr": "Bords croustillants, cœur fondant.",
+        "ar": "أطراف مقرمشة وقلب طري.",
+        "en": "Crisp edges, soft centre."
+      },
+      "price": 200,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/cookie",
+      "available": true
+    },
+    {
+      "id": "tiramisu",
+      "category": "bites",
+      "name": { "fr": "Tiramisu", "ar": "تيراميسو", "en": "Tiramisu" },
+      "desc": {
+        "fr": "Mascarpone, biscuits imbibés d'espresso, cacao.",
+        "ar": "ماسكاربوني وبسكويت مشبّع بالإسبريسو وكاكاو.",
+        "en": "Mascarpone, espresso-soaked biscuits, cocoa."
+      },
+      "price": 400,
+      "options": { "sizes": false, "milks": false },
+      "image": "img/tiramisu",
+      "available": false
+    }
+  ]
+}

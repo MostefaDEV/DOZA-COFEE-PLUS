@@ -1,0 +1,77 @@
+{
+  "_note": "Gallery tiles. 'photo' tiles use an image key (path under public/assets without extension). 'brand' tiles are typographic. Add a photo: drop the file in public/assets/img and add a line here.",
+  "items": [
+    {
+      "id": "g-shopfront",
+      "kind": "photo",
+      "image": "shopfront",
+      "alt": {
+        "fr": "Le panneau lumineux Doza au coucher du soleil",
+        "ar": "لافتة دوزا المضيئة عند الغروب",
+        "en": "The lit Doza sign at sunset"
+      }
+    },
+    {
+      "id": "g-pancakes",
+      "kind": "photo",
+      "image": "img/pancakes",
+      "alt": {
+        "fr": "Une cliente présente une assiette de pancakes au chocolat",
+        "ar": "زبونة تقدّم طبق بان كيك بالشوكولاتة",
+        "en": "A guest holding a plate of chocolate pancakes"
+      }
+    },
+    { "id": "g-tagline", "kind": "brand", "tone": "accent", "text": "tagline" },
+    {
+      "id": "g-cooler",
+      "kind": "photo",
+      "image": "img/green-cooler",
+      "alt": {
+        "fr": "Un green cooler tendu vers l'objectif",
+        "ar": "كوب من المنعش الأخضر ممدود نحو الكاميرا",
+        "en": "A green cooler held out to the camera"
+      }
+    },
+    {
+      "id": "g-sign",
+      "kind": "photo",
+      "image": "img/sign-detail",
+      "alt": {
+        "fr": "Détail du panneau : القعدة et DOZA",
+        "ar": "تفاصيل اللافتة: القعدة ودوزا",
+        "en": "Sign detail: القعدة and DOZA"
+      }
+    },
+    {
+      "id": "g-logo",
+      "kind": "photo",
+      "image": "logo",
+      "alt": {
+        "fr": "Le logo rond de Doza Coffee",
+        "ar": "شعار دوزا كوفي الدائري",
+        "en": "The round Doza Coffee logo"
+      }
+    },
+    {
+      "id": "g-plate",
+      "kind": "photo",
+      "image": "img/pancakes-plate",
+      "alt": {
+        "fr": "Gros plan sur les pancakes, noix, banane et pistache",
+        "ar": "لقطة قريبة للبان كيك بالجوز والموز والفستق",
+        "en": "Close-up of pancakes with walnuts, banana and pistachio"
+      }
+    },
+    { "id": "g-est", "kind": "brand", "tone": "sign", "text": "est" },
+    {
+      "id": "g-sticker",
+      "kind": "photo",
+      "image": "img/cooler-sticker",
+      "alt": {
+        "fr": "L'autocollant d'été Doza sur un gobelet",
+        "ar": "ملصق دوزا الصيفي على الكوب",
+        "en": "The Doza summer sticker on a cup"
+      }
+    }
+  ]
+}

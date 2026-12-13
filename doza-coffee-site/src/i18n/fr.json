@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Doza Coffee · Café à Annaba | Your daily dose of delight",
+    "description": "Doza Coffee, le coffee shop d'Annaba : espresso, lattes, boissons fraîches et pancakes. Commandez depuis votre table avec le QR code. Horaires, adresse et carte.",
+    "ogLocale": "fr_FR"
+  },
+  "lang": { "fr": "Français", "ar": "العربية", "en": "English", "label": "Langue" },
+  "nav": {
+    "skip": "Aller au contenu",
+    "home": "Doza Coffee, accueil",
+    "main": "Navigation principale",
+    "menu": "La carte",
+    "story": "Notre histoire",
+    "builder": "Composer",
+    "order": "Commander",
+    "gallery": "Galerie",
+    "visit": "Nous trouver",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "toDark": "Passer en mode nuit",
+    "toLight": "Passer en mode jour"
+  },
+  "hero": {
+    "eyebrow": "Annaba · Depuis 2024",
+    "tagline": "Your daily dose of delight",
+    "lead": "Espresso serré, lattes onctueux, boissons fraîches et pancakes généreux, au cœur d'Annaba.",
+    "ctaMenu": "Voir le menu",
+    "ctaFind": "Nous trouver",
+    "scroll": "Défiler",
+    "cupAlt": "Gobelet noir Doza Coffee avec le logo DOZA"
+  },
+  "sign": {
+    "eyebrow": "Annaba, Algérie",
+    "title": "Le panneau qu'on reconnaît",
+    "p1": "Doza, c'est le petit panneau lumineux qu'on aperçoit depuis le bout de la rue. Derrière, une équipe qui prend le café au sérieux et le reste avec le sourire.",
+    "p2": "Un espresso au comptoir, un latte en terrasse, une pile de pancakes entre amis : chaque visite, c'est votre dose quotidienne de plaisir.",
+    "imgAlt": "La façade de Doza Coffee avec son panneau lumineux القعدة · DOZA"
+  },
+  "story": {
+    "eyebrow": "Du grain à la tasse",
+    "title": "Quatre étapes, une dose",
+    "progress": "Progression de l'histoire",
+    "steps": [
+      {
+        "title": "Origine",
+        "text": "Des grains choisis pour leur douceur et leurs notes de chocolat et de noisette."
+      },
+      {
+        "title": "Torréfaction",
+        "text": "Une torréfaction moyenne, assez sombre pour le corps, assez claire pour l'arôme."
+      },
+      {
+        "title": "Espresso",
+        "text": "Moulu à la minute, extrait en 25 à 30 secondes. Une crème épaisse, couleur noisette."
+      },
+      {
+        "title": "Votre tasse",
+        "text": "Nature, avec du lait ou glacé : il arrive à votre table, prêt à être savouré."
+      }
+    ]
+  },
+  "menu": {
+    "eyebrow": "La carte",
+    "title": "Ce qu'on sert",
+    "categories": "Catégories",
+    "all": "Tout",
+    "favourites": "Favoris",
+    "search": "Rechercher",
+    "searchPlaceholder": "Un latte, un cookie…",
+    "clearSearch": "Effacer la recherche",
+    "results_one": "{{count}} article",
+    "results_other": "{{count}} articles",
+    "empty": "Rien trouvé pour « {{q}} ».",
+    "emptyFav": "Pas encore de favoris. Touchez le cœur d'un article pour l'ajouter.",
+    "unavailable": "Indisponible",
+    "from": "dès",
+    "addFav": "Ajouter {{name}} aux favoris",
+    "removeFav": "Retirer {{name}} des favoris",
+    "favAdded": "{{name}} ajouté aux favoris",
+    "favRemoved": "{{name}} retiré des favoris",
+    "details": ". Voir les détails",
+    "detail": {
+      "close": "Fermer",
+      "size": "Taille",
+      "milk": "Lait",
+      "price": "Prix",
+      "sizes": { "S": "Petit", "M": "Moyen", "L": "Grand" },
+      "orderHint": "Pour commander, scannez le QR code sur votre table."
+    }
+  },
+  "builder": {
+    "eyebrow": "Composer",
+    "title": "Votre boisson, votre dose",
+    "lead": "Choisissez la base, le lait, le sirop et un shot en plus. On vous montre le verre.",
+    "base": "Base",
+    "milk": "Lait",
+    "syrup": "Sirop",
+    "extraShot": "Shot d'espresso en plus",
+    "total": "Total",
+    "yourDrink": "Votre boisson",
+    "cupLabel": "Aperçu : {{desc}}",
+    "bases": {
+      "espresso": "Espresso",
+      "americano": "Americano",
+      "latte": "Latte",
+      "cappuccino": "Cappuccino",
+      "mocha": "Mocha",
+      "matcha": "Matcha"
+    },
+    "milks": {
+      "none": "Sans lait",
+      "whole": "Entier",
+      "lactoseFree": "Sans lactose",
+      "oat": "Avoine",
+      "almond": "Amande"
+    },
+    "syrups": {
+      "none": "Aucun",
+      "vanilla": "Vanille",
+      "caramel": "Caramel",
+      "hazelnut": "Noisette"
+    },
+    "cta": "Commandez-la à votre table : scannez le QR code."
+  },
+  "order": {
+    "eyebrow": "Commander à table",
+    "title": "Asseyez-vous. Scannez. C'est servi.",
+    "note": "La commande se fait uniquement depuis le QR code posé sur chaque table.",
+    "steps": [
+      { "title": "Installez-vous", "text": "Choisissez une table, en salle ou en terrasse." },
+      {
+        "title": "Scannez",
+        "text": "Le QR code de la table ouvre la carte sur votre téléphone. Pas d'application à installer."
+      },
+      { "title": "C'est servi", "text": "Votre commande part en cuisine et arrive à votre table." }
+    ],
+    "phoneLabel": "Démonstration animée de la commande par QR code",
+    "demo": {
+      "table": "Table 7",
+      "add": "Ajouter",
+      "cart": "Panier",
+      "send": "Commander",
+      "sent": "Commande envoyée",
+      "preparing": "En préparation",
+      "served": "C'est servi !"
+    }
+  },
+  "gallery": {
+    "eyebrow": "Galerie",
+    "title": "Chez Doza",
+    "open": "Agrandir : {{alt}}",
+    "close": "Fermer",
+    "prev": "Photo précédente",
+    "next": "Photo suivante",
+    "counter": "{{i}} sur {{n}}",
+    "est": "Depuis 2024"
+  },
+  "reviews": {
+    "eyebrow": "Avis",
+    "title": "Ce qu'ils en disent",
+    "example": "Exemple",
+    "rating": "{{n}} sur 5",
+    "pause": "Mettre le défilement en pause",
+    "play": "Reprendre le défilement"
+  },
+  "visit": {
+    "eyebrow": "Nous trouver",
+    "title": "Passez nous voir",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "open": "Ouvert",
+    "closed": "Fermé",
+    "closesAt": "Ferme à {{time}}",
+    "opensAt": "Ouvre à {{time}}",
+    "opensDay": "Ouvre {{day}} à {{time}}",
+    "today": "Aujourd'hui",
+    "closedDay": "Fermé",
+    "days": {
+      "mon": "Lundi",
+      "tue": "Mardi",
+      "wed": "Mercredi",
+      "thu": "Jeudi",
+      "fri": "Vendredi",
+      "sat": "Samedi",
+      "sun": "Dimanche"
+    },
+    "whatsapp": "WhatsApp",
+    "call": "Appeler",
+    "directions": "Itinéraire",
+    "instagram": "Instagram",
+    "loadMap": "Afficher la carte",
+    "mapTitle": "Carte : Doza Coffee à Annaba",
+    "mapNote": "La carte est chargée depuis Google Maps."
+  },
+  "footer": {
+    "note": "Site vitrine. Les commandes se font uniquement via le QR code à table.",
+    "rights": "© {{year}} Doza Coffee, Annaba.",
+    "follow": "Suivez-nous",
+    "top": "Haut de page",
+    "easter": "Une pluie de grains, offerte par la maison."
+  },
+  "cursor": { "view": "Voir" },
+  "toast": { "close": "Fermer la notification" }
+}

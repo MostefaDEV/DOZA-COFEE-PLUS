@@ -1,0 +1,45 @@
+/* ───────────── Doza design tokens ─────────────
+   Colours come from the shop: the black sign, the near-white logo disc and the tan building.
+   Components use role names only (surface, ink, accent…) so dark mode just swaps values. */
+:root {
+  --surface: #fbfaf8;
+  --surface-2: #f3f1ec;
+  --ink: #141210;
+  --ink-soft: #6f675f; /* 5.3:1 on surface */
+  --rule: #e7e1d7;
+  --sign: #000000;
+  --on-sign: #fbfaf8;
+  --accent: #c2a688; /* tan: fills, lines, large shapes only on light backgrounds (2.2:1) */
+  --accent-ink: #7e6449; /* tan for small text on light backgrounds (5.3:1 on surface, 4.9:1 on surface-2) */
+
+  /* Placeholder block for missing photos */
+  --placeholder: #ebe7df;
+
+  /* Layout */
+  --gutter: clamp(16px, 4vw, 48px);
+  --section-pad: clamp(72px, 12vw, 192px);
+  --nav-h: 64px;
+  --maxw: 1440px;
+
+  /* Motion (mirrors src/lib/motion.ts) */
+  --dur-instant: 120ms;
+  --dur-fast: 240ms;
+  --dur-base: 480ms;
+  --dur-slow: 800ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  color-scheme: light;
+}
+
+/* "Doza at night" */
+[data-theme='dark'] {
+  --surface: #000000;
+  --surface-2: #141210;
+  --ink: #fbfaf8;
+  --ink-soft: #a39b92; /* 7.7:1 on black */
+  --rule: #2a2622;
+  --accent-ink: #c2a688; /* 9.1:1 on black */
+  --placeholder: #1c1916;
+  color-scheme: dark;
+}

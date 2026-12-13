@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!--head:start-->
+    <title>Doza Coffee · Annaba</title>
+    <meta name="description" content="Doza Coffee, Annaba : your daily dose of delight." />
+    <!--head:end-->
+    <meta name="theme-color" content="#000000" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/fonts/archivo-latin-wdth.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script>
+      // Runs before first paint: theme, language redirect, preloader skip.
+      (function () {
+        var d = document.documentElement;
+        try {
+          var ls = window.localStorage;
+          var t = ls.getItem('doza:theme');
+          if (t !== 'dark' && t !== 'light')
+            t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          d.setAttribute('data-theme', t);
+          // Crawlers and audit tools see each URL as it is (Googlebot renders as en-US and would
+          // otherwise never index the French page).
+          var bot =
+            /bot|crawl|spider|slurp|lighthouse|inspectiontool|facebookexternalhit|preview/i.test(
+              navigator.userAgent,
+            );
+          if (!bot && (location.pathname === '/' || location.pathname === '/index.html')) {
+            var l = ls.getItem('doza:lang');
+            if (!l) {
+              var n = (
+                (navigator.languages && navigator.languages[0]) ||
+                navigator.language ||
+                'fr'
+              ).toLowerCase();
+              l = n.indexOf('ar') === 0 ? 'ar' : n.indexOf('en') === 0 ? 'en' : 'fr';
+            }
+            if (l === 'ar' || l === 'en') {
+              location.replace('/' + l + '/' + location.search + location.hash);
+              return;
+            }
+          }
+          var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (ls.getItem('doza:seen') || reduce) d.classList.add('pl-skip');
+          ls.setItem('doza:seen', '1');
+        } catch (e) {
+          d.classList.add('pl-skip');
+        }
+      })();
+    </script>
+    <style>
+      /* Preloader: pure CSS so it paints before any JS. Max 1.3s, skipped on repeat visits. */
+      #preloader {
+        position: fixed;
+        inset: 0;
+        z-index: 200;
+        display: grid;
+        place-items: center;
+        background: #000;
+        animation: pl-out 1ms linear 1.3s forwards;
+      }
+      #root {
+        position: relative;
+        z-index: 201;
+      }
+      html:not(.pl-skip) #root {
+        animation: pl-reveal 1.3s linear;
+      }
+      .pl-disc {
+        position: relative;
+        width: 132px;
+        height: 132px;
+        border-radius: 9999px;
+        overflow: hidden;
+        box-shadow: inset 0 0 0 2px #fbfaf8;
+      }
+      .pl-fill {
+        position: absolute;
+        inset: -12px 0 0 0;
+        background: #c2a688;
+        transform: translateY(100%);
+        animation: pl-fill 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .pl-fill::before {
+        content: '';
+        position: absolute;
+        top: -9px;
+        left: 0;
+        width: 200%;
+        height: 12px;
+        background: radial-gradient(circle at 12px -3px, transparent 10px, #c2a688 10.5px) 0 0 /
+          24px 12px repeat-x;
+        animation: pl-wave 0.7s linear infinite;
+      }
+      .pl-mark {
+        position: absolute;
+        inset: 30px;
+        opacity: 0;
+        animation: pl-mark 0.35s ease-out 0.35s forwards;
+      }
+      html.pl-skip #preloader {
+        display: none;
+      }
+      @keyframes pl-fill {
+        to {
+          transform: translateY(0);
+        }
+      }
+      @keyframes pl-wave {
+        to {
+          transform: translateX(-24px);
+        }
+      }
+      @keyframes pl-mark {
+        to {
+          opacity: 1;
+        }
+      }
+      /* Page hidden while the disc fills, then grows out of the disc (0.75s → 1.3s). */
+      @keyframes pl-reveal {
+        0%,
+        57.6% {
+          clip-path: circle(0px at 50% 50vh);
+        }
+        57.7% {
+          clip-path: circle(66px at 50% 50vh);
+          animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
+        }
+        100% {
+          clip-path: circle(150vmax at 50% 50vh);
+        }
+      }
+      @keyframes pl-out {
+        to {
+          opacity: 0;
+          visibility: hidden;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="preloader" aria-hidden="true">
+      <div class="pl-disc">
+        <div class="pl-fill"></div>
+        <svg class="pl-mark" viewBox="0 0 100 100" fill="#000">
+          <path d="M12 32V6h82v88H12V72" fill="none" stroke="#000" stroke-width="5.5" />
+          <rect x="22" y="18" width="5.5" height="64" />
+          <path fill-rule="evenodd" d="M36 20h9a13 13 0 0 1 0 26h-9zM42 26h3a7 7 0 0 1 0 14h-3z" />
+          <path
+            fill-rule="evenodd"
+            d="M64 33a11 13 0 1 0 22 0a11 13 0 1 0-22 0zM70.2 33a4.8 7 0 1 0 9.6 0a4.8 7 0 1 0-9.6 0z"
+          />
+          <path d="M36 56h22v5.5L44 76.5h14V82H36v-5.5L50 61.5H36z" />
+          <path
+            fill-rule="evenodd"
+            d="M62 82l9.5-26h7L88 82h-6.5l-2-6h-9l-2 6zM72.3 70.5h5.4L75 62.5z"
+          />
+        </svg>
+      </div>
+    </div>
+    <div id="root"><!--app--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

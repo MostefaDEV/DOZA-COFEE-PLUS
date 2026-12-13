@@ -1,0 +1,27 @@
+{
+  "_note": "PLACEHOLDERS: address, coordinates, hours, phone and Instagram below are example values. Replace them with the real ones before going live.",
+  "name": "Doza Coffee",
+  "address": {
+    "street": "12 Rue Ibn Khaldoun",
+    "district": "Centre-ville",
+    "city": "Annaba",
+    "postalCode": "23000",
+    "country": "DZ"
+  },
+  "geo": { "lat": 36.9003, "lng": 7.7553 },
+  "timezone": "Africa/Algiers",
+  "hours": {
+    "mon": [["07:00", "23:00"]],
+    "tue": [["07:00", "23:00"]],
+    "wed": [["07:00", "23:00"]],
+    "thu": [["07:00", "23:00"]],
+    "fri": [["14:00", "00:30"]],
+    "sat": [["08:00", "00:30"]],
+    "sun": [["07:00", "23:00"]]
+  },
+  "phone": "+213555000000",
+  "whatsapp": "213555000000",
+  "instagram": "doza.coffee",
+  "email": "",
+  "founded": "2024"
+}

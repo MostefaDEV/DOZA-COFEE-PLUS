@@ -1,0 +1,55 @@
+{
+  "_note": "PLACEHOLDER REVIEWS: these are sample texts so the layout can be checked. Replace them with real customer reviews (Google, Instagram) before going live, then set placeholder to false. While placeholder is true, each card shows an 'Example' tag so nothing is presented as a real review.",
+  "placeholder": true,
+  "items": [
+    {
+      "id": "r1",
+      "author": "Amina B.",
+      "rating": 5,
+      "lang": "fr",
+      "text": "Le spanish latte est devenu mon rituel du matin. Service rapide, équipe adorable."
+    },
+    {
+      "id": "r2",
+      "author": "Yacine M.",
+      "rating": 5,
+      "lang": "ar",
+      "text": "أفضل قهوة في عنابة، والجو هادئ ومريح للعمل."
+    },
+    {
+      "id": "r3",
+      "author": "Sarah K.",
+      "rating": 5,
+      "lang": "en",
+      "text": "Ordered from the QR code at my table and it arrived in minutes. The pancakes are huge."
+    },
+    {
+      "id": "r4",
+      "author": "Walid H.",
+      "rating": 4,
+      "lang": "fr",
+      "text": "Espresso bien serré, comme il faut. Le panneau dehors, on le reconnaît de loin."
+    },
+    {
+      "id": "r5",
+      "author": "Lina D.",
+      "rating": 5,
+      "lang": "ar",
+      "text": "المنعش الأخضر رائع في أيام الصيف، أنصح به بشدة."
+    },
+    {
+      "id": "r6",
+      "author": "Karim S.",
+      "rating": 5,
+      "lang": "fr",
+      "text": "Super terrasse, musique cool, et le frappé caramel est dangereux."
+    },
+    {
+      "id": "r7",
+      "author": "Nour A.",
+      "rating": 5,
+      "lang": "en",
+      "text": "Clean, modern and the staff remember your order. My daily dose, literally."
+    }
+  ]
+}
