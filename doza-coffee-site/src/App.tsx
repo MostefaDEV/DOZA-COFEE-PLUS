@@ -13,9 +13,6 @@ const Cursor = lazy(() => import('./components/Cursor').then((m) => ({ default: 
 // Below-the-fold sections are separate chunks. The prerendered HTML is shown right away and each
 // section hydrates on its own when its code arrives, so no single long task blocks the phone.
 const Sign = lazy(() => import('./sections/Sign').then((m) => ({ default: m.Sign })));
-const BeanToCup = lazy(() =>
-  import('./sections/BeanToCup').then((m) => ({ default: m.BeanToCup })),
-);
 const MenuSection = lazy(() => import('./sections/Menu').then((m) => ({ default: m.MenuSection })));
 const Founder = lazy(() => import('./sections/Founder').then((m) => ({ default: m.Founder })));
 const OrderAtTable = lazy(() =>
@@ -49,9 +46,6 @@ export function App() {
           <Hero />
           <Suspense fallback={null}>
             <Sign />
-          </Suspense>
-          <Suspense fallback={null}>
-            <BeanToCup />
           </Suspense>
           <Suspense fallback={null}>
             <MenuSection />

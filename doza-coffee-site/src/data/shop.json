@@ -1,5 +1,5 @@
 {
-  "_note": "Phone, WhatsApp, Instagram and the Google Maps link are real (Dec 2026). The street address and hours are still examples: replace them. The Maps link currently opens Annaba (the city), not a pin on the café: for an exact map, share the café's own pin and update mapsUrl, geo and mapQuery.",
+  "_note": "Phone, WhatsApp, Instagram and the Google Maps location (DOZA COFFE ELQAADA) are real (Dec 2026). The street address and hours are still examples: replace them.",
   "name": "Doza Coffee",
   "address": {
     "street": "12 Rue Ibn Khaldoun",
@@ -9,11 +9,11 @@
     "country": "DZ"
   },
   "geo": {
-    "lat": 36.897375,
-    "lng": 7.7500122
+    "lat": 36.9186835,
+    "lng": 7.763652
   },
-  "mapsUrl": "https://maps.app.goo.gl/6Cp1xXmHkBvKYsrE8",
-  "mapQuery": "36.897375,7.7500122",
+  "mapsUrl": "https://www.google.com/maps/place/DOZA+COFFE+ELQAADA/@36.9186878,7.7610771,17z/data=!4m6!3m5!1s0x12f00700460052fb:0x5ea1b151192738c!8m2!3d36.9186835!4d7.763652!16s%2Fg%2F11wj6g4xx3",
+  "mapQuery": "36.9186835,7.763652",
   "timezone": "Africa/Algiers",
   "hours": {
     "mon": [["07:00", "23:00"]],

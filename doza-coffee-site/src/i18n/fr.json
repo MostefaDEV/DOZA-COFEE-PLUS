@@ -41,29 +41,6 @@
     "p2": "Un espresso au comptoir, un latte en terrasse, une pile de pancakes entre amis : chaque visite, c'est votre dose quotidienne de plaisir.",
     "imgAlt": "La façade de Doza Coffee avec son panneau lumineux القعدة · DOZA"
   },
-  "story": {
-    "eyebrow": "Du grain à la tasse",
-    "title": "Quatre étapes, une dose",
-    "progress": "Progression de l'histoire",
-    "steps": [
-      {
-        "title": "Origine",
-        "text": "Des grains choisis pour leur douceur et leurs notes de chocolat et de noisette."
-      },
-      {
-        "title": "Torréfaction",
-        "text": "Une torréfaction moyenne, assez sombre pour le corps, assez claire pour l'arôme."
-      },
-      {
-        "title": "Espresso",
-        "text": "Moulu à la minute, extrait en 25 à 30 secondes. Une crème épaisse, couleur noisette."
-      },
-      {
-        "title": "Votre tasse",
-        "text": "Nature, avec du lait ou glacé : il arrive à votre table, prêt à être savouré."
-      }
-    ]
-  },
   "menu": {
     "eyebrow": "La carte",
     "title": "Ce qu'on sert",

@@ -41,29 +41,6 @@
     "p2": "An espresso at the counter, a latte on the terrace, a stack of pancakes with friends: every visit is your daily dose of delight.",
     "imgAlt": "The Doza Coffee shopfront with its lit sign القعدة · DOZA"
   },
-  "story": {
-    "eyebrow": "Bean to cup",
-    "title": "Four steps, one dose",
-    "progress": "Story progress",
-    "steps": [
-      {
-        "title": "Origin",
-        "text": "Beans chosen for their sweetness and their notes of chocolate and hazelnut."
-      },
-      {
-        "title": "Roast",
-        "text": "A medium roast: dark enough for body, light enough for aroma."
-      },
-      {
-        "title": "Espresso",
-        "text": "Ground to order, pulled in 25 to 30 seconds. Thick, hazelnut-coloured crema."
-      },
-      {
-        "title": "Your cup",
-        "text": "Black, with milk or iced: it arrives at your table, ready to enjoy."
-      }
-    ]
-  },
   "menu": {
     "eyebrow": "The menu",
     "title": "What we serve",

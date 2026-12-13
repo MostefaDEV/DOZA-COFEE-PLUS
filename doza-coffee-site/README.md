@@ -25,14 +25,13 @@ npm run format     # Prettier
 
 Ces valeurs sont des exemples. Chaque fichier concerné porte une note `_note` qui le rappelle.
 
-| Quoi                                                 | Où                                           |
-| ---------------------------------------------------- | -------------------------------------------- |
-| Adresse (rue)                                        | `src/data/shop.json`                         |
-| Horaires                                             | `src/data/shop.json` → `hours`               |
-| **Tous les prix** (repris de Yassir)                 | `src/data/menu.json`                         |
-| Avis clients (textes d'exemple, marqués « Exemple ») | `src/data/reviews.json`                      |
-| Point exact du café sur Google Maps                  | `src/data/shop.json` → `mapsUrl`, `mapQuery` |
-| Adresse finale du site                               | variable `SITE_URL` sur Render               |
+| Quoi                                                 | Où                             |
+| ---------------------------------------------------- | ------------------------------ |
+| Adresse (rue)                                        | `src/data/shop.json`           |
+| Horaires                                             | `src/data/shop.json` → `hours` |
+| **Tous les prix** (repris de Yassir)                 | `src/data/menu.json`           |
+| Avis clients (textes d'exemple, marqués « Exemple ») | `src/data/reviews.json`        |
+| Adresse finale du site                               | variable `SITE_URL` sur Render |
 
 Téléphone, WhatsApp et Instagram (`doza_coffee_co`) sont les vrais. Pour les photos où l'on reconnaît une personne, assurez-vous d'avoir son accord.
 
@@ -89,7 +88,7 @@ Fichier `src/data/shop.json`.
 - Deux plages dans la journée : `[["07:00", "12:00"], ["15:00", "23:00"]]`.
 - `phone` au format international (`+213…`), `whatsapp` sans le `+`, `instagram` sans `@`.
 - `mapsUrl` : le lien Google Maps ouvert par le bouton « Itinéraire ».
-- `mapQuery` : ce que montre la carte Google intégrée (des coordonnées `lat,lng` ou le nom d'un lieu). Le lien actuel pointe sur la ville d'Annaba : remplacez-le par le point exact du café.
+- `mapQuery` : ce que montre la carte Google intégrée (des coordonnées `lat,lng` ou le nom d'un lieu).
 - `geo` : latitude et longitude, utilisées pour les données Google (JSON-LD).
 
 Les horaires et l'adresse alimentent aussi les données Google (JSON-LD) à chaque `npm run build`.
@@ -159,14 +158,13 @@ npm run format     # Prettier
 
 These values are examples. Each data file says so in its `_note` field.
 
-| What                                              | Where                                        |
-| ------------------------------------------------- | -------------------------------------------- |
-| Street address                                    | `src/data/shop.json`                         |
-| Opening hours                                     | `src/data/shop.json` → `hours`               |
-| **All prices** (taken from Yassir)                | `src/data/menu.json`                         |
-| Customer reviews (sample texts, tagged "Example") | `src/data/reviews.json`                      |
-| The café's exact pin on Google Maps               | `src/data/shop.json` → `mapsUrl`, `mapQuery` |
-| Final site address                                | `SITE_URL` variable on Render                |
+| What                                              | Where                          |
+| ------------------------------------------------- | ------------------------------ |
+| Street address                                    | `src/data/shop.json`           |
+| Opening hours                                     | `src/data/shop.json` → `hours` |
+| **All prices** (taken from Yassir)                | `src/data/menu.json`           |
+| Customer reviews (sample texts, tagged "Example") | `src/data/reviews.json`        |
+| Final site address                                | `SITE_URL` variable on Render  |
 
 Phone, WhatsApp and Instagram (`doza_coffee_co`) are the real ones. For photos where a person can be recognised, make sure you have their consent.
 
@@ -201,7 +199,7 @@ In `src/data/shop.json`:
 - Two ranges in one day: `[["07:00", "12:00"], ["15:00", "23:00"]]`.
 - `phone` in international format (`+213…`), `whatsapp` without the `+`, `instagram` without `@`.
 - `mapsUrl`: the Google Maps link opened by the Directions button.
-- `mapQuery`: what the embedded Google map shows (`lat,lng` coordinates or a place name). The current link points to the city of Annaba: replace it with the café's exact pin.
+- `mapQuery`: what the embedded Google map shows (`lat,lng` coordinates or a place name).
 - `geo`: latitude and longitude, used in the Google structured data (JSON-LD).
 
 Hours and address also feed the Google structured data (JSON-LD) on every `npm run build`.
